@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T02:00:45Z",
+ "updated_at": "2026-11-29T03:00:42Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "NXtX9wBdtFg",
+   "title": "【呉座勇一vs高橋弘樹】自己PRの天才！実力は普通…なぜ歴史に名を残した？【ReHacQ】",
+   "published": "2026-11-29T02:30:08+00:00",
+   "url": "https://www.youtube.com/watch?v=NXtX9wBdtFg",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nビジネスパーソンにとって役にたつ教養を楽しく学んでいく番組\n「ReHacQリベラルアーツ」\n今回は国際日本文化研究センター准教授の呉座勇一さんにお越しいただき、\n日本文化と「侘び寂び」、連歌師が果たした役割\n宗祇が名を残した理由について語っていただきました！\n\n出演者：呉座勇一（国際日本文化研究センター 准教授）\n　　　　高橋弘樹\n\n呉座勇一さんの著書『令和に生かす日本史』\nhttps://amzn.asia/d/02rYMOyF\n\n▼関連動画▼\nこの動画の前編はこちら\n【呉座勇一vs高橋弘樹】日本初のタレント「宗祇」とは！？京都のセレブで貧乏ごっこが大流行とは？【ReHacQ】\nhttps://youtu.be/bO-ooOq_vC8\n\n▼おすすめ動画▼\n【呉座勇一vs高橋弘樹】武士道は嘘だった？メンツが最優先、武士の起源とは？【ReHacQ】\nhttps://youtu.be/xkmlX5kigSU\n\n【野村泰紀vs宇宙の終わり】衝撃！物理学者が予測する宇宙の最後とは？【ReHacQ高橋弘樹】\nhttps://youtu.be/-11_WOIBy0A\n\n【呉座勇一vs高橋弘樹】室町幕府が激怒...戦が絶えない中世の関東とは？【ReHacQ】\nhttps://youtu.be/d1afurwKrfY\n\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#芸能人 #タレント #宗祇 #室町時代 #侘び寂び #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 1,
+   "added_at": "2026-11-29T03:00:42Z",
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  },
   {
    "video_id": "2rGzKURIpqg",
    "title": "【なぜオフィスに野菜を置くのか？】従業員が本当に求める福利厚生／1個100円からの「設置型社食」が選ばれる理由／野菜ECも八百屋も失敗／上場までの14年間",
