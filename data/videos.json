@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T09:00:46Z",
+ "updated_at": "2026-11-30T10:00:44Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,18 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "ggNZegwk_tY",
+   "title": "日本にいるのに時差ぼけ? 休日の「寝だめ」が月曜日を壊す理由 #篠原梨菜 #crossdig #tbs",
+   "published": "2026-11-30T08:40:24+00:00",
+   "url": "https://www.youtube.com/shorts/ggNZegwk_tY",
+   "description": "日本にいるのに時差ぼけ? 休日の「寝だめ」が月曜日を壊す理由 #篠原梨菜 #crossdig #tbs",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-11-30T10:00:44Z"
+  },
   {
    "video_id": "dXIx2We5zJA",
    "title": "AIのデータ需要拡大  データセンターを垂直統合へ",
