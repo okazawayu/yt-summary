@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T15:00:54Z",
+ "updated_at": "2026-11-30T16:00:46Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "JGe5e66eO0k",
+   "title": "【1日12:00〜生配信】JFA超分析／日本サッカー協会で何が起きているのか？【木崎伸也×カキーノ】",
+   "published": "2026-11-30T15:08:53+00:00",
+   "url": "https://www.youtube.com/watch?v=JGe5e66eO0k",
+   "description": "1日12:00〜 日本サッカー協会を超分析します。出演者は木崎伸也氏、垣内一之氏。「通知をONにする」ボタンより登録してお待ちください。\n\n＜ゲスト＞\n木崎伸也｜スポーツライター\n1975年、東京都生まれ。2002年夏にオランダへ移住。翌2003年から6年間、ドイツを拠点に欧州サッカーを取材。スポーツ誌『Number』はじめ、各メディアに寄稿。最新刊は小説『アイム・ブルー』。2018年10月よりサッカーカンボジア代表のスタッフに。\n\n垣内一之｜スポーツニッポン記者\n1998年にイタリアに移住し、約8年間、中田英寿、中村俊輔、柳沢敦ら日本人選手を中心にセリエAを取材。2006年のドイツW杯後に帰国し、現在はスポニチで取材を続けている。",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-11-30T16:00:46Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
+  },
   {
    "video_id": "3TqO9XrmXx0",
    "title": "【日本のインフレ予想「2%割れ」の意味】エコノミスト末廣徹／植田総裁はAI株安も“ひるまず\"利上げか／「条件付き」タカ派2人の論理／“構造変化\"は原油＆円安で7割説明できる【The Priority】",
@@ -636,7 +649,7 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 3,
+   "attempts": 4,
    "added_at": "2026-11-30T12:00:55Z",
    "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
   },
