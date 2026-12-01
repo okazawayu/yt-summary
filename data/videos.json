@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:00:43Z",
+ "updated_at": "2026-12-01T09:00:45Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,31 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "iA74H8WFoeM",
+   "title": "真実よりも「ユーザーに忖度」科学的事実を曲げるAIの致命的な弱点 #tbs #crossdig #篠原梨菜",
+   "published": "2026-12-01T08:40:14+00:00",
+   "url": "https://www.youtube.com/shorts/iA74H8WFoeM",
+   "description": "真実よりも「ユーザーに忖度」科学的事実を曲げるAIの致命的な弱点 #tbs #crossdig #篠原梨菜",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-01T09:00:45Z"
+  },
+  {
+   "video_id": "bMh5gTDfhv0",
+   "title": "【ReHacQ vs 外国人不動産問題】民泊・転売ヤー・中華マン…今マンションで何が？日本の土地は誰のもの！？【牧野知弘vs川崎希】",
+   "published": "2026-12-01T06:54:21+00:00",
+   "url": "https://www.youtube.com/watch?v=bMh5gTDfhv0",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n今回は、オラガ総研株式会社代表取締役の牧野知弘さん、不動産事業を経営している川崎希さんにお越しいただき、\n外国人が日本の不動産価格やマンション管理に及ぼす影響や、タワーマンションの転売ヤーの現状についてお話をお伺いしました。\n\n出演者：牧野知弘（不動産事業プロデューサー/オラガ総研株式会社代表取締役）\n　　　　川崎希 （不動産事業経営）\n\n▼関連動画▼\nこの動画の前編はこちら\n【ReHacQ vs 不動産バブル】中古マンション下落？相続で大量売却？不動産バブルは崩壊したのか【牧野知弘vs川崎希】\nhttps://www.youtube.com/watch?v=YG40F8adJxE&t=95s\n\n▼おすすめ動画▼\n【ReHacQ vs 住宅ローンのプロ】住宅購入の注意点！絶対やってはいけない返済方法とは？【富永順三vs須黒清華】\n https://www.youtube.com/watch?v=igAVFeAd_jA\n\n【問題だらけの住宅相続】空き家になる前の早めの対策が吉！売れない・貸せない親の家はどうすべき？【須黒清華】\nhttps://www.youtube.com/watch?v=FIZ77U8UHfs&t=82s\n\n【ReHacQvs不動産】高市政権で不動産市場は大転換期!インフレでの投資術とは？住宅ローンは怖くない...なぜ？【牧野知弘&藤代宏一&東留伽】\nhttps://www.youtube.com/watch?v=2HfdRAxILvs&t=1514s\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\n https://x.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#不動産   #マンション  #不動産投資 #外国人不動産問題 #中古マンション   #中華マンション #中華マン#民泊  #投資  #リフォーム  #借地権  #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 1,
+   "added_at": "2026-12-01T09:00:45Z",
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  },
   {
    "video_id": "RnV1JtNZL5w",
    "title": "【1分1秒が生死を分ける】事故の瞬間に自動通報／事故直後のドライバーを1人にしない／1日約200件の通報に応える東京海上日動「DAP」緊急対応の最前線に迫る",
