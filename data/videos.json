@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T09:00:45Z",
+ "updated_at": "2026-12-01T10:00:46Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -19,6 +19,19 @@
  ],
  "videos": [
   {
+   "video_id": "lC-x1gA5d0w",
+   "title": "【PIVOT VOTE 10月結果発表】2888票の投票で10月の人気コンテンツを分析／新企画PIVOT LIVEの人気は？／今熱い AI・半導体コンテンツ／集計期間 10/31〜11/16",
+   "published": "2026-12-01T09:00:19+00:00",
+   "url": "https://www.youtube.com/watch?v=lC-x1gA5d0w",
+   "description": "視聴者参加型企画「PIVOT VOTE」。\n皆様から寄せられた「10月公開コンテンツ人気投票」の結果をお届けします。\n\n今月も12/1から11月分のPIVOT VOTEを行います。投票者の中から抽選で100名様に【Amazonギフトカード 3,000円分】をプレゼントしますので、奮ってご投票ください。\n\n▼PIVOT VOTE 10月の受賞コンテンツはこちらからご覧ください\nhttps://pivotmedia.co.jp/vote/2026-10/result?src=youtube\n\n「面白い」部門\n1位 https://www.youtube.com/watch?v=hIDW0yct7WQ\n2位 https://www.youtube.com/watch?v=d1GG85g5VKU\n3位 https://www.youtube.com/watch?v=n0hipQNCZaM\n\n「学びになる＆行動につながる」部門\n1位 https://www.youtube.com/watch?v=hIDW0yct7WQ\n2位 https://www.youtube.com/watch?v=Nx9aJ1emt_s\n3位 https://www.youtube.com/watch?v=B8F9kO-qDyU\n\n「世の中のためになる」部門\n1位 https://www.youtube.com/watch?v=zCPwllpF0Qs\n2位 https://www.youtube.com/watch?v=d1GG85g5VKU\n3位 https://www.youtube.com/watch?v=Nx9aJ1emt_s\n\n━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=26nswkg4&redirect=https://pivotmedia.co.jp/movie/15360\n━━━━━━━━━━━━━━━━━━━━\n\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15360&display_type=article&override=true\n\n#PIVOTVOTE #ランキング #ビジネス動画 #投資 #健康 #サイエンス #キャリア #AI #インフラ #自己啓発 #佐々木紀彦 #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-01T10:00:46Z",
+   "last_error": "Gemini混雑のため次回再試行（HTTP 503: {'error': {'code': 503, 'message': 'This model is currently experienci）"
+  },
+  {
    "video_id": "iA74H8WFoeM",
    "title": "真実よりも「ユーザーに忖度」科学的事実を曲げるAIの致命的な弱点 #tbs #crossdig #篠原梨菜",
    "published": "2026-12-01T08:40:14+00:00",
@@ -26,7 +39,7 @@
    "description": "真実よりも「ユーザーに忖度」科学的事実を曲げるAIの致命的な弱点 #tbs #crossdig #篠原梨菜",
    "channel_key": "tbs_bloomberg",
    "channel_name": "TBS CROSS DIG",
-   "status": "pending",
+   "status": "skipped_short",
    "attempts": 0,
    "added_at": "2026-12-01T09:00:45Z"
   },
