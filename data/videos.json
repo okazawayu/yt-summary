@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T06:00:45Z",
+ "updated_at": "2026-12-02T07:00:43Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "aT37FYAgqyw",
+   "title": "【速報解説：金正恩国賓訪中。日本が警戒すべき4つの取引】「国賓」待遇の意味／米朝会談は習近平次第／三者の思惑／マイアミのG20で何が取引されるか／非核化の旗が降ろされる／日本への請求書",
+   "published": "2026-12-02T06:00:14+00:00",
+   "url": "https://www.youtube.com/watch?v=aT37FYAgqyw",
+   "description": "収録日：12月2日 10:00\n\n━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=27rcwrq0&redirect=https://pivotmedia.co.jp/movie/15371\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15371&display_type=article&override=true\n\n＜ゲスト＞\n田村耕太郎｜シンガポール国立大学 リー・クアンユー公共政策大学院 兼任教授\n早大卒、慶大MBA、イエール大院等修了。山一證券、大阪日日新聞社長を経て参院議員。\n14年よりシンガポール国立大兼任教授。22年～26年一橋大ビジネススクールICS客員教授。22年よりカリフォルニア大で「アメリカ地政学プログラム」を主宰。メルマガを配信中:https://www.mag2.com/m/0001374391\n\n＜目次＞\n00:00　金正恩の訪中と米朝ディール\n04:26　中国主導の米朝会談と日本の危機\n08:26　米中取引の代償と日本の生存戦略\n\nクレジット\n写真：新華社/アフロ\n\n#速報 #解説 #日本 #アメリカ #金正恩 #北朝鮮 #中国 #国賓 #習近平 #G20 #非核化 #訪中 #核 #ロシア #経済 #米朝会談 #会談 #トランプ #韓国 #ピボット #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-02T07:00:43Z",
+   "last_error": "Gemini混雑のため次回再試行（HTTP 503: {'error': {'code': 503, 'message': 'This model is currently experienci）"
+  },
   {
    "video_id": "nCAPgCnLx64",
    "title": "【登録者限定コンテンツを始めます】現在の転職市場「3つの波」／「PIVOT CAREER」が提供する価値／第一線のプロに質問できる「LIVE配信」などをスタート【PIVOT】",
