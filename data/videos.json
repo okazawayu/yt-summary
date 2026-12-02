@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T08:00:43Z",
+ "updated_at": "2026-12-02T09:00:45Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -2860,9 +2860,9 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-02T08:00:43Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
   },
   {
    "video_id": "xbf4mLHEPwg",
