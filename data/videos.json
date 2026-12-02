@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:00:43Z",
+ "updated_at": "2026-12-02T02:00:54Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,20 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "nCAPgCnLx64",
+   "title": "【登録者限定コンテンツを始めます】現在の転職市場「3つの波」／「PIVOT CAREER」が提供する価値／第一線のプロに質問できる「LIVE配信」などをスタート【PIVOT】",
+   "published": "2026-12-02T01:00:20+00:00",
+   "url": "https://www.youtube.com/watch?v=nCAPgCnLx64",
+   "description": "12月から始まる「PIVOT CARERR」登録者限定コンテンツのお知らせです。\n是非ご視聴ください。\n\n動画内で紹介している「プロフィール情報」は下記よりご登録いただけます。\nhttps://pivotmedia.co.jp/app/profile\n\nご登録のほどよろしくお願いいたします。",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-02T02:00:54Z",
+   "duration": 180,
+   "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+  },
   {
    "video_id": "aJ_7y2Dy9sc",
    "title": "【2日12:00〜生配信】2027年の日経平均を展望／AIバブルは崩壊するか／半導体株の影響【井出真吾】",
