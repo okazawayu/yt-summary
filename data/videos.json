@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:00:54Z",
+ "updated_at": "2026-12-02T03:00:44Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -26,11 +26,76 @@
    "description": "12月から始まる「PIVOT CARERR」登録者限定コンテンツのお知らせです。\n是非ご視聴ください。\n\n動画内で紹介している「プロフィール情報」は下記よりご登録いただけます。\nhttps://pivotmedia.co.jp/app/profile\n\nご登録のほどよろしくお願いいたします。",
    "channel_key": "pivot",
    "channel_name": "PIVOT",
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
    "added_at": "2026-12-02T02:00:54Z",
    "duration": 180,
-   "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+   "summary": {
+    "tldr": [
+     "転職市場では求人倍率上昇や年収アップなど3つの大きなチャンスが到来している。",
+     "PIVOTはキャリア支援施策として限定イベントやライブ配信、厳選企業の紹介を開始する。",
+     "サービス利用のためPIVOTアプリでの簡単なプロフィール登録を呼びかけている。"
+    ],
+    "conclusion": "現在の転職市場は求人倍率の上昇や年収アップ率の過去最高記録、年齢の壁の緩和など大きなチャンスを迎えています。PIVOTでは視聴者のキャリア形成を後押しするため、プロに直接相談できる限定ライブ配信や選考に直結する厳選企業紹介などの新施策「PIVOT CAREER」を開始し、アプリでのプロフィール登録を案内しています。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "転職市場における3つの大きなチャンス",
+      "points": [
+       "企業の採用意欲が高まり求人倍率は2.86倍に上昇している",
+       "転職者の45.6%が年収1割以上アップを達成し過去最高を記録",
+       "40代以上の転職率も上昇し年齢の壁が低くなっている"
+      ]
+     },
+     {
+      "start": "1:11",
+      "title": "キャリア支援の新施策「PIVOT CAREER」",
+      "points": [
+       "経営者や第一線のプロと話せる限定イベントやLIVE配信を実施する",
+       "番組で知った企業へそのまま選考へ進める仕組みを提供する",
+       "無駄なスカウトが来ない安心設計になっている"
+      ]
+     },
+     {
+      "start": "2:00",
+      "title": "PIVOTアプリでのプロフィール登録のお願い",
+      "points": [
+       "サービス利用にあたりPIVOTアプリでのプロフィール登録が必要となる",
+       "登録しても知らない企業やエージェントから無闇に連絡が来ることはない",
+       "概要欄のリンクから登録が可能である"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "野島",
+      "claims": [
+       "現在の転職市場は求人倍率や年収増加率の観点から大きなチャンスである",
+       "PIVOT CAREERを通じて第一線のプロへの質問機会や厳選企業の選考機会を提供する",
+       "視聴者のキャリア支援のためアプリでのプロフィール登録をお願いしたい"
+      ],
+      "role": "PIVOT MC"
+     }
+    ],
+    "keywords": [
+     "PIVOT CAREER",
+     "転職市場",
+     "求人倍率",
+     "プロフィール登録",
+     "キャリア形成"
+    ],
+    "data_points": [
+     "求人倍率 2.86倍（2026年）",
+     "転職による年収1割以上アップ率 45.6%（過去最高）",
+     "40代の転職率 7.1%（2025年）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 6008,
+    "output_tokens": 706
+   },
+   "summarized_at": "2026-12-02T03:00:44Z"
   },
   {
    "video_id": "aJ_7y2Dy9sc",
@@ -41,8 +106,9 @@
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 0,
-   "added_at": "2026-12-02T00:00:45Z"
+   "attempts": 1,
+   "added_at": "2026-12-02T00:00:45Z",
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "KQw8Uk5_mys",
