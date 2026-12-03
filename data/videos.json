@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T23:00:44Z",
+ "updated_at": "2026-12-03T00:00:47Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -30,6 +30,19 @@
    "attempts": 0,
    "added_at": "2026-12-02T23:00:44Z",
    "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+  },
+  {
+   "video_id": "kCJGTGCPfiQ",
+   "title": "【3日(木)12:00~生配信】圧力強めるロシアの実態／JT損失1.38兆円と一時管理の衝撃／領空侵犯と核搭載衛星の脅威／国防費17兆ルーブル戦時経済の限界／高市政権の対ロ戦略とサハリン2",
+   "published": "2026-12-02T12:34:23+00:00",
+   "url": "https://www.youtube.com/watch?v=kCJGTGCPfiQ",
+   "description": "3日(木)12:00~の生配信で対日圧力を強める一方、7年ぶりの首脳対話に応じるなどロシアはなぜ日本を揺さぶるのか、第一生命経済研究所の西濵徹氏、笹川平和財団 上席研究員の畔蒜泰助氏に伺います。\n\n＜ゲスト＞\n西濵徹｜第一生命経済研究所 経済調査部 主席エコノミスト\n一橋大学経済学部を卒業後、国際協力銀行（JBIC）を経て、2008年に第一生命経済研究所入社。アジアなど新興国のマクロ経済・政治分析を担当。参議院第一特別調查室客員調查員も経験。\n\n畔蒜泰助｜笹川平和財団 上席研究員\n早稲田大学政治経済学部を卒業後、モスクワ国立国際関係大学修士課程を修了。東京財団研究員や国際協力銀行モスクワ事務所上席駐在員を経て現職。専門はユーラシア地政学や日露関係。著書に『「今のロシア」がわかる本』。\n\n＜サムネイル＞\n写真：代表撮影/AP/アフロ\n\n#ロシア #JT #プーチン #ロシア経済 #日ロ関係 #領空侵犯 #核搭載衛星 #サハリン2 #択捉島 #ヴァルダイ会議 #高市政権 #地政学リスク #経済安全保障 #国際情勢 #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-03T00:00:47Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
   },
   {
    "video_id": "g5krhvnoXgU",
