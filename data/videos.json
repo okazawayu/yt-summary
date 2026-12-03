@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T10:00:52Z",
+ "updated_at": "2026-12-03T11:00:47Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "fgojM9bM2II",
+   "title": "【翻訳AIの精度は人間並み】英語→日本語の通訳は「遅延2秒が限界」／NASA目指し渡米→AIの天才に出会い起業→米国トップ企業が150億円超で買収／OpenAI級を生み出す方法【1on1 Tech】",
+   "published": "2026-12-03T10:00:28+00:00",
+   "url": "https://www.youtube.com/watch?v=fgojM9bM2II",
+   "description": "最先端のテックストーリーをわかりやすくお届けする番組「1on1 Tech」。\n今回のテーマは【英語の壁はなくなった 日本発音声AIが世界進出】です。\n\nスマホに向かって英語で話すと、わずか2〜3秒遅れて日本語の音声が聞こえてきます。スタジオで同時通訳アプリを実演してくれたのは、Kotoba Technologies 共同創業者 兼 CEOの小島熙之さんです。\n\n「この1年で通訳の精度は2.5倍。状況によっては、人間の同時通訳に並ぶ」と小島さんは言います。\n\nでは、英語はどこまでAIに任せられるのでしょうか。会議では気にならない「2秒の遅れ」が、雑談では壁になると小島さんは指摘。AI時代に英語を学ぶ意味を考えます。\n\nさらに番組では、小島さんがAI研究の道に進んだ経緯も伺います。\nロケットを作りたいとアメリカに渡った小島さんにAI研究者としての道をひらいた、大学1年でのある教授との出会いとは？音声AI大手のElevenLabsは、なぜKotobaの買収を決めたのか？東京に世界最先端のAI研究拠点をつくる構想についても伺います。\n\nぜひ最後までご覧ください！\n\n◆チャプター◆\n00:00 日本発「音声AI」が世界進出\n02:57 Kotobaの現在地 同時通訳アプリを体験\n07:02 たった1年で英語の壁が消滅した\n14:10 きっかけは“偶然の出会い” 研究者・小島熙之の歩み\n30:37 米国の巨人が買収を選んだ理由\n41:53 日本から「OpenAI」級を生む方法\n\n◆出演◆\n▼小島 熙之\nKotoba Technologies 共同創業者 兼 CEO\nミシガン大学卒。プリンストン大学、Hugging Faceでの研究を経て、2023年にコーネル大学でコンピューターサイエンスの博士号を取得。Fugaku-LLMの共同開発にも携わる。\n2023年にKotoba Technologiesを共同創業。音声基盤モデルの研究開発と社会実装に取り組む。\n\n▼中川 雅博\nTBS CROSS DIG with Bloomberg ビジネスエディター\n東洋経済新報社で『週刊東洋経済』『会社四季報』の記者・編集者として、自動車、航空、IT業界などを担当。その後NewsPicks編集部に移り、テクノロジー業界を取材。副編集長としてチームを統括。2025年1月にTBSテレビ入社、TBS CROSS DIGで企業・産業コンテンツを担当。\nX: @mshrnakagawa（ https://x.com/mshrnakagawa ）\nMail: nakagawa.masahiro@tbs.co.jp\n\n◆スタッフ◆\nディレクター：井部直樹 佐藤朱里 小栗幸来\n映像編集：三島悠\nサムネイルデザイン：日下部里実\n\n◆収録日◆\n2026年11月24日\n\n＼お知らせ／\nCROSS DIGではこのたび、ニューズレターをはじめました！\nCROSS DIGのMCを務める3人が、ニューズレター読者に向けたオリジナルコラムをお届けします。\n▼竹下隆一郎のFUTURE MEMO：テーマはグローバル、メディアビジネス、書籍や思想の話題\n▼中川雅博のTECH SCOPE：テーマは生成AI、テック、ビジネス\n▼篠原梨菜の「インサイト・ノート」：テーマは身体と心、小説、食と人生\n登録はこちらから→ https://cp.info.tbs.co.jp/dig_newsletter\n\n◆各種Podcastでも配信中！！◆\n▼Spotify: https://open.spotify.com/show/3Aw",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-03T11:00:47Z",
+   "last_error": "Gemini混雑のため次回再試行（HTTP 503: {'error': {'code': 503, 'message': 'This model is currently experienci）"
+  },
   {
    "video_id": "s3I0VjMYXsw",
    "title": "「マッコリ」に世界のZ世代が熱狂 #makgeolli  #中川雅博 #korea #kculture #tbs #crossdig",
