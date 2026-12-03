@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T06:00:43Z",
+ "updated_at": "2026-12-03T07:00:47Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -29,6 +29,19 @@
    "status": "pending",
    "attempts": 0,
    "added_at": "2026-12-03T06:00:43Z",
+   "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+  },
+  {
+   "video_id": "E6RGii3Mc9Q",
+   "title": "【高橋弘樹vsアルコール依存】あなたは依存症？断酒できないのは意思の弱さ？高橋の断酒体験とは【ReHacQvs垣渕洋一】",
+   "published": "2026-12-03T02:28:51+00:00",
+   "url": "https://www.youtube.com/watch?v=E6RGii3Mc9Q",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n今回は、東京アルコール医療総合センター・センター長の垣渕洋一さんに\nアルコール依存の実態や依存を断つ方法について、お話を伺いました。\n\n出演者：垣渕洋一（東京アルコール医療総合センター・センター長）\n　　　　高橋弘樹\n\n▼おすすめ動画▼\n【清水宏保vs田中渓】緊張は消さなくて良い？世界一が実践！金メダリストの本番力とは？【ReHacQ】\nhttps://youtu.be/3K9LsvR2UVI\n\n【人生を変える発信術】趣味と仕事…自ら動けば勝てる！？遠回りを強みにする方法とは？【プチ鹿島＆田中渓＆ReHacQ】\nhttps://youtu.be/nlmwYo_OlSE\n\n【動画戦略vs企業PR】商品は売り込まない！？老舗書店「有隣堂」…企業動画の勝ち筋とは？【有隣堂＆ReHacQ】\nhttps://youtu.be/vs8fCPkdYcM\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#依存症 #アルコール #アル中 #酒 #禁酒 #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-03T07:00:47Z",
    "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
   },
   {
