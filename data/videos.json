@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T22:00:43Z",
+ "updated_at": "2026-12-03T23:00:48Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "yI341lYDOaI",
+   "title": "【日本を生成AIの先進国にする】ElevenLabsへ売却（1億ドル超）を決めた理由／日米投資家の反応／歴史的なディール／東京で研究組織を強化／世界の中核に日本人が入る意味／東京からグローバルで戦う",
+   "published": "2026-12-03T22:00:10+00:00",
+   "url": "https://www.youtube.com/watch?v=yI341lYDOaI",
+   "description": "━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=27r9fdld&redirect=https://pivotmedia.co.jp/movie/15375\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15375&display_type=article&override=true\n\n＜ゲスト＞\n小島熙之｜Kotoba Technologies, Inc. CEO\nコーネル大院博士。専門は自然言語処理。EMNLP 2022最優秀論文賞。米メタやHugging Faceを経て、LLM「富岳」プロジェクトを共同創設。世界を牽引するAI研究の旗手。孫正義育英財団生。現在は国内の産学連携を横断的に主導する。\n\n笠井淳吾｜Kotoba Technologies, Inc. CTO\nワシントン大博士。シカゴ豊田工科大助教授。引用数で国内NLP研究者のトップ40に入る第一人者。米メタやマイクロソフト等で実務経験を積み、AIの社会実装に精通する。NAACL2022最優秀論文賞を受賞。孫正義育英財団生。船井海外奨学金受給者。\n\n＜関連動画＞\nhttps://youtu.be/-HGPKMFRyks\nhttps://youtu.be/N30YYfIqGEg\nhttps://youtu.be/gx6V2jKFkIA\n\n＜目次＞\n00:00　ダイジェスト\n00:59　異例の大型買収劇の全貌\n04:00　買収を決断した本当の理由\n08:43　東京に世界最先端ラボ誕生\n14:14　相槌の壁と音声AIの進化\n19:12　日本を生成AI先進国にする\n24:04　急成長ユニコーンの組織力\n27:30　憧れを捨てた起業家精神\n32:04　日本のAIの未来と覚悟\n\nサムネイル\n写真：iStock\n\n#生成AI #音声AI #コトバテクノロジーズ #小島熙之 #笠井淳吾 #AIスタートアップ #イグジット #M&A #起業 #ディープテック #シリコンバレー #グローバル展開 #テクノロジー #イノベーション #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-03T23:00:48Z",
+   "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+  },
   {
    "video_id": "Boku2nm1qqk",
    "title": "【ひろゆきvsキズナアイ】トップVTuberが語る奇跡の10年…成功と苦悩とは？【ReHacQvs吉田尚記】",
