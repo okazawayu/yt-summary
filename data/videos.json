@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T20:00:44Z",
+ "updated_at": "2026-12-03T21:00:46Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -184,10 +184,118 @@
    "description": "▼前編はこちら（この動画）：https://youtu.be/tT1w1b2nd_Y\n▼後編はこちら：（12/10 20時 公開）　\n\n━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=26e7qdh2&redirect=https://pivotmedia.co.jp/movie/15356\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15356&display_type=article&override=true\n\n▼チャンネル登録&高評価お願いします▼\nhttps://youtube.com/c/PIVOT公式チャンネル\n\n▼「ランキング超分析」とは\n世の中にあふれる様々なランキングから気になるテーマのランキングをピックアップ。専門家と共に徹底分析し、時代を読み解く。\n\n＜出演＞\n寺本勝哉　エクシング（U-NEXT.HD） コミュニケーション戦略部 部長\n唯野奈津実　カラオケ評論家／カラオケ大会プロデューサー／エンジョイシング 代表\nhttps://x.com/yuinonatsumi\n\n＜MC＞\n竹内由恵　MC／フリーアナウンサー／起業家\nhttps://x.com/yoshie0takeuchi\n西村真二　MC／お笑い芸人\nhttps://x.com/slimboy24\n\n＜目次＞\n00:00　ダイジェスト\n01:08　職場でのカラオケ\n05:50　「サウンドロゴ」ランキング\n11:06　「サビカラ」ランキング\n16:21　JOYSOUNDとDAMの違い\n18:09　カラオケ背景映像の豆知識\n10:16　MC2人は普段どんな曲を歌う？\n20:46　「20～50代が盛り上がる曲」ランキング\n24:07　「職場カラオケのNG作法」ランキング\n29:50　「中高年に喜ばれる歌手」ランキング\n32:20　「若者に喜ばれる歌手」ランキング\n35:28　次回予告\n\nサムネイル\n写真：iStock\n\n＜関連動画＞\n▼「ランキング超分析」再生リスト\nhttps://www.youtube.com/playlist?list=PL-edxQ__zW_VshOTPwjSdf8nK-4CAMwf7\n\n▼「ランキング超分析」日本株\n前編：https://youtu.be/_DBsN23z_i0\n後編：https://youtu.be/eh093se2VxM\n\n▼「ランキング超分析」ドラマ・映画\n前編：https://youtu.be/wIlXNuA9N-s\n後編：https://youtu.be/hmAOnruedSI\n\n▼「ランキング超分析」2026年上半期ヒット総括・下半期ヒット予測\n前編：https://youtu.be/OL8aKRO2Oag\n後編：https://youtu.be/w6xT7q2yMhQ\n\n▼「ランキング超分析」Gemini\n前編：https://youtu.be/R",
    "channel_key": "pivot",
    "channel_name": "PIVOT",
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
    "added_at": "2026-12-03T12:00:48Z",
-   "last_error": "Gemini混雑のため次回再試行（HTTP 503: {'error': {'code': 503, 'message': 'This model is currently experienci）"
+   "summary": {
+    "tldr": [
+     "職場の宴会シーズンに向けカラオケの活用法や選曲のコツを分析。",
+     "短時間で終わるサウンドロゴやサビカラがタイパ良く盛り上がる。",
+     "世代別の定番曲やNG作法を押さえることで失敗を防げる。"
+    ],
+    "conclusion": "職場カラオケでは世代間のギャップを埋める選曲やマナーが重要となります。サウンドロゴなどのタイパ重視コンテンツの活用や、相手世代が喜ぶ歌手（BOØWYやMrs. GREEN APPLEなど）の選曲を意識することで、一体感を高めることができます。",
+    "chapters": [
+     {
+      "start": "1:08",
+      "title": "職場カラオケの現状とゲスト紹介",
+      "points": [
+       "エクシングの寺本勝哉氏とカラオケ評論家の唯野奈津実氏が登場",
+       "コロナ禍以降のカラオケ市場はV字回復傾向にあると解説"
+      ]
+     },
+     {
+      "start": "5:50",
+      "title": "「サウンドロゴ」ランキング",
+      "points": [
+       "企業のCM等で流れるサウンドロゴがタイパの良い選曲として注目される",
+       "1位の「伯方の塩」は高得点が出にくくチャレンジ企画としてバズっている"
+      ]
+     },
+     {
+      "start": "11:06",
+      "title": "「サビカラ」ランキング",
+      "points": [
+       "前奏やAメロを飛ばしてサビだけを歌うタイパ重視のコンテンツ",
+       "1位はaikoの「カブトムシ」、4位の「サウダージ」を実演"
+      ]
+     },
+     {
+      "start": "16:21",
+      "title": "JOYSOUNDとDAMの違いと背景映像の秘密",
+      "points": [
+       "JOYSOUNDは楽曲数44万曲以上でアニメやボカロに強み",
+       "カラオケ背景映像は「歌の邪魔をしないこと」を基本に作られている"
+      ]
+     },
+     {
+      "start": "20:46",
+      "title": "20〜50代が盛り上がる曲ランキング",
+      "points": [
+       "1位「サウダージ」、2位「小さな恋のうた」、3位「タッチ」がランクイン",
+       "THE FIRST TAKE等の影響で若者世代が昭和・平成のヒット曲を認識"
+      ]
+     },
+     {
+      "start": "24:07",
+      "title": "職場カラオケのNG作法",
+      "points": [
+       "人が歌っている時のスマホ操作やイントロ開始直後のトイレ移動はNG",
+       "歌う側の「自己陶酔した熱唱」や「歌いながらの言い訳」も不評"
+      ]
+     },
+     {
+      "start": "29:50",
+      "title": "世代別に喜ばれる歌手ランキング",
+      "points": [
+       "若者が歌うと中高年が喜ぶ歌手1位は「BOØWY」、2位は「中森明菜」",
+       "中高年が上手く歌うと若者に喜ばれる歌手1位は「Mrs. GREEN APPLE」"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "寺本勝哉",
+      "claims": [
+       "サウンドロゴやサビカラなど短時間で楽しめるタイパ重視のカラオケコンテンツが人気を集めている",
+       "JOYSOUNDは44万曲以上の豊富な楽曲数が強みで、アニメやボカロ曲のラインナップも充実している"
+      ],
+      "role": "エクシング コミュニケーション戦略部 部長"
+     },
+     {
+      "name": "唯野奈津実",
+      "claims": [
+       "職場カラオケでは他人の歌唱中の行動や態度が評価に影響するため、マナー配慮が重要である",
+       "若者世代がBOØWYや中森明菜などを選曲すると、中高年世代から非常に喜ばれる"
+      ],
+      "role": "カラオケ評論家／エンジョイシング代表"
+     }
+    ],
+    "keywords": [
+     "カラオケ",
+     "JOYSOUND",
+     "サウンドロゴ",
+     "サビカラ",
+     "サウダージ",
+     "BOØWY",
+     "Mrs. GREEN APPLE",
+     "職場カラオケ"
+    ],
+    "data_points": [
+     "JOYSOUND掲載楽曲数：44万曲以上",
+     "サウンドロゴランキング1位：伯方の塩",
+     "20〜50代が盛り上がる曲1位：サウダージ（ポルノグラフィティ）",
+     "若者が歌うと中高年に喜ばれる歌手1位：BOØWY",
+     "中高年が歌うと若者に喜ばれる歌手1位：Mrs. GREEN APPLE"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.5-flash",
+    "prompt_tokens": 69769,
+    "output_tokens": 864,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-03T21:00:46Z"
   },
   {
    "video_id": "vnt281Cuahc",
