@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T09:00:48Z",
+ "updated_at": "2026-12-03T10:00:52Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,18 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "s3I0VjMYXsw",
+   "title": "「マッコリ」に世界のZ世代が熱狂 #makgeolli  #中川雅博 #korea #kculture #tbs #crossdig",
+   "published": "2026-12-03T08:40:07+00:00",
+   "url": "https://www.youtube.com/shorts/s3I0VjMYXsw",
+   "description": "「マッコリ」に世界のZ世代が熱狂 #makgeolli  #中川雅博 #korea #kculture #tbs #crossdig",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-03T10:00:52Z"
+  },
   {
    "video_id": "88XNj3l1K5w",
    "title": "【9年連続で転入超過】偶然か戦略か？岡山市の隣･瀬戸内市が選ばれる理由／「7つのゼロ円」で子育て世代を支援／アクセス･コスパ･生活利便性を黒石健太郎市長に聞く",
@@ -455,7 +467,7 @@
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 3,
+   "attempts": 4,
    "added_at": "2026-12-03T00:00:47Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
