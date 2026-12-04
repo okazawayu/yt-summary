@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T03:00:45Z",
+ "updated_at": "2026-12-04T04:00:44Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "xxBXbDemGzY",
+   "title": "【近視は現代病か？】子供も大人も予防が可能／遺伝性はほぼない／根本原因はスマホではない／小学生の視力低下50年で倍増／1日2時間〇〇を増やせ【PIVOT HEALTH】",
+   "published": "2026-12-04T03:00:21+00:00",
+   "url": "https://www.youtube.com/watch?v=xxBXbDemGzY",
+   "description": "━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=27xvxzgz&redirect=https://pivotmedia.co.jp/movie/15374\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15374&display_type=article&override=true\n\n＜ゲスト＞\n窪田良｜医師・窪田製薬ホールディングスCEO\n慶應義塾大学医学部卒業。慶應大医学部客員教授、米NASA HRP研究代表者などを歴任。虎の門病院勤務を経て米ワシントン大学助教授。2002年創薬ベンチャーアキュセラを創業。16年窪田製薬ホールディングスを発足し本社を日本に移転。\n\n＜参考書籍＞\n『近視は病気です』\n窪田良（著）東洋経済新報社（刊）\nhttps://link.amazon/B0fIU1LpJ\n※上記リンクURLはAmazonアソシエイトのリンクを使用しています。\n\n＜目次＞\n00:00　ダイジェスト\n00:41　近視は治せる病気なのか？\n06:36　スマホより室内生活が原因\n11:14　眼軸が伸びる近視の正体\n18:17　遺伝の誤解と完全矯正\n26:11　1日2時間の外光で予防\n\nサムネイル\n写真：iStock\n\n#近視 #視力 #予防 #病気 #小学生 #中学生 #中高生 #子ども #視力低下 #スマホ #パソコン #PC #外遊び #現代病 #眼球 #メカニズム #屋外活動 #予防法 #ピボット #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-04T04:00:44Z",
+   "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+  },
   {
    "video_id": "yI341lYDOaI",
    "title": "【日本を生成AIの先進国にする】ElevenLabsへ売却（1億ドル超）を決めた理由／日米投資家の反応／歴史的なディール／東京で研究組織を強化／世界の中核に日本人が入る意味／東京からグローバルで戦う",
