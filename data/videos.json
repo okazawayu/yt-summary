@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T05:00:50Z",
+ "updated_at": "2026-12-04T06:00:45Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -18,6 +18,31 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "9Cut3KwPy00",
+   "title": "【AI前提社会を生き抜くために】 KDDIが仕掛けるAIの最前線／企業のAI活用の5つのステージ／AIネイティブ･ディスラプター／大企業が新規事業に挑む意義",
+   "published": "2026-12-04T05:00:38+00:00",
+   "url": "https://www.youtube.com/watch?v=9Cut3KwPy00",
+   "description": "【Sponsored by KDDI】\nイベントやカンファレンスからビジネスのヒントを探る「& EVENT」。今回は「AIトレンド最前線2026〜AI前提社会を生き抜くために〜」をテーマに、POSTS 代表の梶谷健人さん、KDDI 事業開発部長の高橋明子さんに話を聞きました。\n\n※本動画は2026年10月27日に開催された【KDDI SUMMIT 2026】のセッションを収録･編集したものです。\n\n▼「KDDI SUMMIT 2026」の詳細はこちら\nhttps://bit.ly/4A5tAbr\n\n▼ 目次\n00:00 ダイジェスト\n00:52 オープニング\n04:40 AIトレンド最前線\n06:21 企業のAI活用の5つのステージ\n13:29 AIネイティブ･ディスラプター\n15:42 新規事業の重要性\n21:28 AI実装の現場を解剖\n31:21 大企業が新規事業に挑む意義\n\n▼ 出演者情報\n梶谷健人｜POSTS 代表\n生成AIなどの先端テクノロジーに強いプロダクト戦略アドバイザーとして、10社以上の顧問に従事。新規事業立ち上げからプロダクトグロースまで、再現性のある事業づくりと成長を支援している。\n\n高橋明子｜KDDI 事業開発部長\n入社以来マーケティング領域を中心に活動。au/UQ･役員補佐などを経て現職。現在は新しい事業の立ち上げや国内外パートナーとの協業を担当。\n\n#AIエージェント #新規事業 #フィジカルAI #ヒューマノイド  #KDDI  #Buffmee  #バフミー #Chikemoo #チケムー",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-04T06:00:45Z",
+   "last_error": "429: {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limi"
+  },
+  {
+   "video_id": "tv4zCmFUtxg",
+   "title": "AI時代のインフラビジネスを支える東芝を超分析",
+   "published": "2026-12-04T05:00:34+00:00",
+   "url": "https://www.youtube.com/shorts/tv4zCmFUtxg",
+   "description": "【Sponsored by 東芝】\n注目の企業や職種を徹底分析していく番組「&超分析」。就活に、転職に役立つ情報をお届けします。\n今回は「AI時代のインフラビジネスを支える東芝を超分析」をテーマに、東芝 データセンター事業推進室の竹内栄さん、深谷亜ん理さん、早稲田大学ビジネススクール教授の入山章栄さんに話を聞きました。\n\n\n▼採用情報・インターンシップ情報　東芝新卒採用ページはこちら\nhttps://bit.ly/4eROKSM\n \n▼東芝キャリア採用ページはこちら\nhttps://bit.ly/4zGLSzu\n\n▼「東芝」の企業情報はこちら\nhttps://bit.ly/4A3eDax\n \n▼データセンターソリューションについてはこちら\nhttps://bit.ly/3XOXMdn\n\n▼出演者情報\n竹内栄｜東芝 Nextビジネス開発部 データセンター事業推進室\n東芝入社後、防衛関連および官公庁などの電源設備営業を担当。2010年よりデータセンター事業に従事。その後は社会システム事業部の営業統括を経て、2025年よりデータセンター事業推進室GM(ゼネラルマネージャー)に就任。\n\n深谷亜ん理 ｜東芝 Nextビジネス開発部 データセンター事業推進室\n東芝入社後、企業向けICTソリューション営業を担当。経営企画部を経て、2025年よりデータセンター事業推進室エキスパート。データセンター事業に関する事業企画･プロモーション･顧客企業への提案を担当。\n\n入山章栄｜早稲田大学ビジネススクール 教授\n三菱総合研究所を経て2008年に米ピッツバーグ大学経営大学院より博士号(Ph.D.)を取得。\n同年、米ニューヨーク州立大学バッファロー校ビジネススクール助教授に就任。\n2013年に早稲田大学ビジネススクール准教授。2019年4月から現職。\n\n#データセンター #ai #インフラ #チップ #トークン #半導体 #エネルギー #キャリア #就活 #転職 #入山章栄 #東芝 #pivot #HDD #新卒 #世界にまだないあたりまえをつくろう",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T06:00:45Z"
+  },
   {
    "video_id": "xxBXbDemGzY",
    "title": "【近視は現代病か？】子供も大人も予防が可能／遺伝性はほぼない／根本原因はスマホではない／小学生の視力低下50年で倍増／1日2時間〇〇を増やせ【PIVOT HEALTH】",
@@ -770,6 +795,18 @@
     "truncated": false
    },
    "summarized_at": "2026-12-03T09:00:48Z"
+  },
+  {
+   "video_id": "-h1lbqr2K5A",
+   "title": "【円安vs日本経済】金融のプロが徹底解説!!日本は金融政策を具体的にどう改善すべきか!?【内田稔＆熊野英生＆山口真由＆ReHacQ】",
+   "published": "2026-12-03T06:29:48+00:00",
+   "url": "https://www.youtube.com/watch?v=-h1lbqr2K5A",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nこの番組は、「教養としての投資」と題しまして、マーケットに関連するニュースについて専門家に詳しくお話を伺いながら、知識や教養を身につけ、主だった経済の動きを深掘りしていきます。\n今回のテーマは、「円安は善か悪か？ 」です。\n\n出演者：\n内田稔（高千穗大学 教授 国際金融アナリスト）\n熊野英生（株式会社ABC経済研究所 代表エコノミスト）\n山口真由（法学者 元財務官僚）\n\n\n▼おすすめ動画▼\n【消費減税vs財源】赤字国債に頼らず財源を確保する考えを示すも…防衛装備品生産の発注“最大8割減”!?【中空麻奈＆永濱利廣＆森本智子＆ReHacQ】\nhttps://www.youtube.com/live/BFGXlQ7kykg?si=NZ9wKNiRqasIILK7\n\n【箕輪厚介&斎藤幸平&西田亮介】祝！200万人突破…今後どうする！？生配信【ReHacQ高橋弘樹】\nhttps://www.youtube.com/live/d55SFxTMBUM?si=JVhpqAnJVhUkErh9\n\n【ひろゆきvs親の看取り】倒れる前に考える！家族会議…自分を犠牲にしない看取りの選択とは？【ReHacQ】\nhttps://youtu.be/-trDuSOf3Kk?si=Nb1KgsRtG2-26c1G\n\n \n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\n https://x.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#金利   #経済   #金融  #投資 #物価    #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-04T06:00:45Z"
   },
   {
    "video_id": "4YYQvaXY26o",
