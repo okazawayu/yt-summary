@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T08:00:45Z",
+ "updated_at": "2026-12-04T09:00:43Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -15,9 +15,187 @@
    "key": "rehacq",
    "name": "ReHacQ",
    "handle": "@rehacq"
+  },
+  {
+   "key": "rakumachi",
+   "name": "楽待",
+   "handle": "@rakumachi"
   }
  ],
  "videos": [
+  {
+   "video_id": "HmyknzorG04",
+   "title": "「学ぶ休暇」が今アツい #中川雅博 #vacation #tbs #crossdig",
+   "published": "2026-12-04T08:40:20+00:00",
+   "url": "https://www.youtube.com/shorts/HmyknzorG04",
+   "description": "「学ぶ休暇」が今アツい #中川雅博 #vacation #tbs #crossdig",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
+  },
+  {
+   "video_id": "iQi6oKVMTDg",
+   "title": "【森永康平×朝倉慶】2027年の株式市場はどうなる？／日経平均10万円の時代は来るのか／AI・半導体相場は復活なるか",
+   "published": "2026-12-04T08:00:23+00:00",
+   "url": "https://www.youtube.com/watch?v=iQi6oKVMTDg",
+   "description": "提供：三井住友トラスト・アセットマネジメント株式会社\n\n▼SMTトレンドランキング・シリーズの詳細▼\nhttps://www.rakumachi.jp/r/devrtut3\n\n▼三井住友トラスト・アセットマネジメント株式会社　公式サイトはこちら▼\nhttps://www.rakumachi.jp/r/tsh6d7hh\n\n▼前編はこちら▼\n【朝倉慶×森永康平】2026年波乱の1年を振り返る／AI・半導体相場がもたらした「熱狂と試練」／投資家の勝敗を分けた要因は\nhttps://youtu.be/KKPrac20zqU\n\nーー[チャプター]ーー\n00:00 ダイジェスト\n00:58 オープニング\n01:21 2027年の日経平均最高値をズバリ予想\n04:44 インフレの動向に注目\n09:03 パラディン森永が占う2027年\n13:05 AI・半導体の今後は\n19:00 AI以外の注目セクター\n21:49 円安は宿命\n24:58 利上げは2％が限界\n28:53 2027年のリスクシナリオ\n34:08 トレンドをつかむモメンタム投資\n44:45 次の相場に備えよ\nーーーーーーーーー\n\nいつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#朝倉慶 #森永康平 #佐田志歩 #楽待 #SMTトレンドランキングシリーズ #モメンタム投資 #AI半導体 #2027年 #新NISA\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z",
+   "summary": {
+    "tldr": [
+     "2027年の日経平均最高値予想は朝倉氏が10万円、森永氏が7万5000円と強気姿勢。",
+     "インフレと金利上昇が最大のリスク要因となるが、AI・半導体相場の本質的成長は継続。",
+     "マネー価値が下落するインフレ局面では、リスクを管理しつつ市場に居続けることが重要。"
+    ],
+    "conclusion": "2027年の市場はインフレ継続と金利急騰のリスクを孕みつつも、株式市場にとっては実質マイナス金利や企業収益の拡大が追い風となり、大幅な株高シナリオが期待されます。AI・半導体セクターは一時的な調整を経ても主役であり続ける見通しで、投資家は金利動向を注視しつつ機動的にトレンドへ乗ることが肝要です。",
+    "chapters": [
+     {
+      "start": "1:21",
+      "title": "2027年日経平均の最高値予想",
+      "points": [
+       "朝倉氏は株高の加速と実質マイナス金利の定着を根拠に日経平均10万円を予想した。",
+       "森永氏は局所的な個別株の波乱を警戒しつつもインデックス全体には強気で7万5000円を提示した。",
+       "為替水準は円高に振れても140〜150円台にとどまり、株式相場にとって追い風が続くと分析された。"
+      ]
+     },
+     {
+      "start": "4:44",
+      "title": "インフレ動向と地政学リスクの行方",
+      "points": [
+       "中東情勢の長期化に伴い、原油価格は高止まりしインフレ要因として作用し続ける懸念がある。",
+       "日本の企業業績は好調だが、生活者の体感する物価高との間で二極化が進むと指摘された。",
+       "金利を容易に引き上げられない日本の財政構造が株式相場への資金流入を後押ししている。"
+      ]
+     },
+     {
+      "start": "9:03",
+      "title": "東洋・西洋占星術から読み解く2027年相場",
+      "points": [
+       "2027年の干支「丁未」は火のエネルギーが弱まる陰の火を示し、戦争の沈静化や和解を示唆する。",
+       "西洋占星術のマイナーグランドラインの配置から、先端技術分野への資金集中が継続すると分析された。",
+       "朝倉氏と森永氏は、占星術や干支が示す相場のサイクル論に共通の合理性を見出した。"
+      ]
+     },
+     {
+      "start": "13:05",
+      "title": "AI・半導体相場の行方と金利の壁",
+      "points": [
+       "AI投資の激化により企業の社債発行と各国の国債発行が重なり、資金の奪い合いから金利上昇圧力がかかる。",
+       "ハイパースケーラー等の業績自体は好調であり、足元の調整で見限るべきではないとされた。",
+       "金利急騰による急落に備え、キャッシュポジションの確保や損切りルールの徹底が求められる。"
+      ]
+     },
+     {
+      "start": "19:00",
+      "title": "AI・半導体以外の注目セクター",
+      "points": [
+       "データセンター増設に伴う電力インフラ、空調設備、水資源関連の需要拡大が見込まれる。",
+       "人手不足と倒産増加が進む建設業界では、受注選別ができる大手企業に利益が集中する構図がある。",
+       "高配当利回り銘柄を豊富に抱える日本株市場は全体として「宝の山」であると評価された。"
+      ]
+     },
+     {
+      "start": "21:49",
+      "title": "為替動向と構造的な円安圧力",
+      "points": [
+       "貿易赤字の定着やデジタル赤字の拡大により、恒常的な実需の円売りフローが解消しにくい。",
+       "為替市場の約9割を占める投機筋にとっても、介入リスクを踏まえると円を売り崩す妙味は薄れている。",
+       "円高方向へ転換しても140円台近辺が下値目処となり、極端な円高への回帰は想定しづらい。"
+      ]
+     },
+     {
+      "start": "24:58",
+      "title": "日銀の利上げ限界と審議委員の交代",
+      "points": [
+       "物価上昇率に対して日銀が利上げできる上限は2%程度であり、実質金利はマイナスにとどまる見込みである。",
+       "2027年に日銀審議委員の任期満了に伴う交代があり、リフレ派議員の登用で利上げペースが鈍化する可能性がある。",
+       "植田総裁体制は任期交代前に政策金利を2%まで引き上げようと急ぐ可能性があると論じられた。"
+      ]
+     },
+     {
+      "start": "28:53",
+      "title": "2027年のリスクシナリオと中央銀行の介入",
+      "points": [
+       "最大のリスクシナリオは、予想を超えたインフレ継続により長期金利の急騰が抑えられなくなることである。",
+       "市場混乱に直面した中央銀行が一時的な緩和・介入を行えば、それを起点に株価上昇が再加速する可能性がある。",
+       "過度な金利上昇に対して株式市場が急激に反応する局面では、激しい値動きに耐える備えが必要となる。"
+      ]
+     },
+     {
+      "start": "34:08",
+      "title": "モメンタム投資の手法と個人投資家の留意点",
+      "points": [
+       "上昇の勢いに順張りするモメンタム投資は有効だが、トレンド終了時に迅速に降りる規律が不可欠である。",
+       "信用取引で長期的に生き残れる投資家は10%未満であり、個人の力量に応じた手法選択が求められる。",
+       "自身で機動的な売買ができない投資家は、インデックス積立など無理のない運用に徹するべきとされた。"
+      ]
+     },
+     {
+      "start": "44:45",
+      "title": "次の相場に向けたメッセージ",
+      "points": [
+       "インフレによる通貨価値下落に対抗するため、ボラティリティを覚悟した上で株式市場に留まることが重要である。",
+       "自分の得意分野や手法を地道に磨き、周囲の雑音や過度な情報に惑わされない姿勢が求められる。"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "朝倉慶",
+      "claims": [
+       "2027年の日経平均は株高加速の波に乗り10万円に到達する可能性がある。",
+       "日本の実質金利はマイナスが維持され、好調な企業収益と相まって日本株は宝の山である。",
+       "インフレが進む局面ではマネーの価値が低下するため、株式市場から退出してはならない。"
+      ],
+      "role": "経済アナリスト / 株式会社アセットパートナーズ代表"
+     },
+     {
+      "name": "森永康平",
+      "claims": [
+       "2027年の日経平均は個別銘柄の波乱を織り込みつつも7万5000円水準を見込む。",
+       "AI・半導体セクターの成長トレンドは終わっておらず、急落時に見限るべきではない。",
+       "金利急騰が相場最大の急所であり、機動的なトレードができないならインデックス投資に徹するべきである。"
+      ],
+      "role": "経済アナリスト / 株式会社マネネ代表取締役社長"
+     }
+    ],
+    "keywords": [
+     "日経平均株価",
+     "モメンタム投資",
+     "インフレ",
+     "AI半導体",
+     "実質金利",
+     "日銀利上げ",
+     "デジタル赤字",
+     "為替相場",
+     "データセンター",
+     "九紫火星"
+    ],
+    "data_points": [
+     "日経平均予想：朝倉慶 10万円、森永康平 7万5000円",
+     "日経平均の高値実績：7万2000円（言及された水準）",
+     "日本のインフレ率言及：3%超（直近統計3.2%、前月2.6%）",
+     "日銀政策金利の限界予想：2.0%",
+     "長期金利言及：日本 3%、米国 6%〜7%",
+     "為替想定レンジ：140円台〜160円台（円高修正でも140円台半ば）",
+     "米国債務利払い費：160兆円",
+     "日本上場企業の4-6月期増益率：7割増益、法人税収30%以上増加"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_tokens": 90599,
+    "output_tokens": 2193,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-04T09:00:43Z"
+  },
   {
    "video_id": "HTssXl6ogFs",
    "title": "【利益100億円へ 急成長の裏側は？】次世代経営者を量産するアイザックの仕組みを超分析／若手に事業を丸ごと任せる理由／「失敗には寛容･怠慢には不寛容」／22歳でCEOに抜擢",
@@ -362,6 +540,18 @@
    "added_at": "2026-12-04T06:00:45Z"
   },
   {
+   "video_id": "sHsqgTxDN_c",
+   "title": "【モナキ】サカイJr.豊富な建築知識《大井町トラックス》",
+   "published": "2026-12-04T03:00:38+00:00",
+   "url": "https://www.youtube.com/shorts/sHsqgTxDN_c",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n\n\n#モナキ #サカイJr. #純烈 #再開発 #建築費高騰 #都市開発 #不動産インサイト #牧野知弘 #堤友香 #楽待\n#Shorts\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
+  },
+  {
    "video_id": "xxBXbDemGzY",
    "title": "【近視は現代病か？】子供も大人も予防が可能／遺伝性はほぼない／根本原因はスマホではない／小学生の視力低下50年で倍増／1日2時間〇〇を増やせ【PIVOT HEALTH】",
    "published": "2026-12-04T03:00:21+00:00",
@@ -476,6 +666,18 @@
     "truncated": false
    },
    "summarized_at": "2026-12-04T07:00:46Z"
+  },
+  {
+   "video_id": "iZO8VHvU92E",
+   "title": "【AIバブルの闇】未上場で1兆ドルの衝撃",
+   "published": "2026-12-04T00:00:35+00:00",
+   "url": "https://www.youtube.com/shorts/iZO8VHvU92E",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#岡元兵八郎 #NVIDIA #楽待 #大川智宏 #ジェンスンフアン #スティーブジョブズ\n#イーロンマスク #テスラ #アップル #ウォーレンバフェット #Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "yI341lYDOaI",
@@ -628,6 +830,135 @@
     "truncated": false
    },
    "summarized_at": "2026-12-04T01:01:14Z"
+  },
+  {
+   "video_id": "HqsnCAVLKeQ",
+   "title": "【中国の洗脳教育】中国で毛沢東ブーム!? 若者が知らない本当の姿",
+   "published": "2026-12-03T12:00:21+00:00",
+   "url": "https://www.youtube.com/shorts/HqsnCAVLKeQ",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#峯村健司 #柯隆 #興梠一郎 #中国 #中国共産党 #共産主義 #NVIDIA #フアンCEO\n#スパイ #中国経済 #楽待\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
+  },
+  {
+   "video_id": "3gg3gc7D2o4",
+   "title": "【日経平均200万】株価はこの先30年上がる／相場64年のサイクル／スーパーエルニーニョの影響／世界最大ファンドが日本回帰《渡部清二×瀧澤信》",
+   "published": "2026-12-03T12:00:07+00:00",
+   "url": "https://www.youtube.com/watch?v=3gg3gc7D2o4",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n▼おすすめの関連動画▼\nhttps://youtu.be/xMZZs33FrjY\nhttps://youtu.be/MUWdN4dU9Ec\n\nーー[チャプター]ーー\n00:00 オープニング\n04:02 30年強気相場と来年の大調整\n09:45 日本株148年チャートと64年サイクル\n17:10 世界時価総額の覇権が日本に戻る\n21:02 スーパーエルニーニョが株価を揺らす\n25:20 ベナーサイクルと世界最大マネーの日本回帰\nーーーーーーーーー\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#日経平均 #株式投資 #楽待\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z",
+   "summary": {
+    "tldr": [
+     "渡部氏は今後30年の長期で日経平均に強気だが来年は大調整と予想",
+     "日本株の148年歴史データからは約64年のサイクルが存在する",
+     "異常気象やベナーサイクルから足元は一度「休む」判断が推奨される"
+    ],
+    "conclusion": "日本株は148年の歴史的サイクル（約64年周期）やベナーサイクル、構造的なインフレへの転換に基づき、2053年には数値上で日経平均200万円を目指す超長期の上昇トレンドにあると見立てられる。しかし、短期的にはスーパーエルニーニョによる異常気象や歴史的周期の過熱感から大きな調整下落が懸念されるため、現在は「買わずに休む」ことが重要とされる。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "出演者紹介と投資の三種の神器",
+      "points": [
+       "複眼経済塾の塾長・渡部清二氏と塾頭・瀧澤信氏が出演",
+       "投資の三種の神器として「新聞の切り抜き」「四季報の通読」「指標ノートの記録」を提示"
+      ]
+     },
+     {
+      "start": "4:02",
+      "title": "30年強気相場と来年の大調整",
+      "points": [
+       "渡部氏は今後30年の長期では日経平均に強気だが、来年にかけては大きく調整・下落すると予想",
+       "瀧澤氏は市場の重鎮たちが「株を休め」と発言していることに注目し、防衛的な姿勢を提唱"
+      ]
+     },
+     {
+      "start": "9:45",
+      "title": "日本株148年チャートと64年サイクル",
+      "points": [
+       "戦前の東株修正株価と戦後の日経平均を繋げた148年チャートを提示",
+       "市場スタートから高値・安値を経て取引所統合に至るまで約64年の周期が存在することを指摘",
+       "過去のインフレ率や四季報価格の推移から、数値上は2053年に日経平均200万円に達する可能性を試算"
+      ]
+     },
+     {
+      "start": "17:10",
+      "title": "世界時価総額の覇権と遷宮サイクル",
+      "points": [
+       "1989年当時は日本株が世界全体の時価総額の約50%を占めていた歴史を振り返る",
+       "伊勢神宮（20年）と出雲大社（60年）の遷宮が重なる「金蔵（かねくら）」のサイクルと日本経済の連動性を考察"
+      ]
+     },
+     {
+      "start": "21:02",
+      "title": "スーパーエルニーニョと株価下落リスク",
+      "points": [
+       "過去3回のスーパーエルニーニョ発生年では、いずれも6月に高値をつけた後、翌年にかけて13〜37%下落した実績を紹介",
+       "異常気象による農水産物への被害が食料品価格の上昇とスタグフレーション懸念を引き起こすと指摘"
+      ]
+     },
+     {
+      "start": "25:20",
+      "title": "ベナーサイクルと海外マネーの日本回帰",
+      "points": [
+       "100年以上前に作られた「ベナーサイクル」でも2026年頃が高値警戒・売りの時期に該当する",
+       "ブラックストーンCEOが「今後10〜20年で日本が中核的投資先になる」と表明した記事を紹介し、長期的には巨額資金の日本回帰を予想"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "渡部清二",
+      "claims": [
+       "今後30年の超長期では日経平均200万円を目指す強気見通しだが、短期的には来年に向けて大きな調整が入る",
+       "日本株148年の歴史から約64年周期のサイクルが存在し、2013年から新しい40年の上昇期に入っている",
+       "スーパーエルニーニョ発生年のアノマリーやベナーサイクルから、現在は「休む」べき時期である"
+      ],
+      "role": "複眼経済塾 塾長"
+     },
+     {
+      "name": "瀧澤信",
+      "claims": [
+       "市場の先輩投資家たちが「休め」と言っているのは、今後の大チャンスに向けた防御的な戦略である",
+       "今年の異常気象はスーパーエルニーニョを超える規模であり、食料・農水産物への打撃からスタグフレーション的影響が懸念される"
+      ],
+      "role": "複眼経済塾 塾頭"
+     }
+    ],
+    "keywords": [
+     "日経平均",
+     "複眼経済塾",
+     "会社四季報",
+     "64年サイクル",
+     "スーパーエルニーニョ",
+     "ベナーサイクル",
+     "ブラックストーン",
+     "スタグフレーション"
+    ],
+    "data_points": [
+     "1950年（昭和25年）の日経平均最安値: 85円",
+     "2053年の日経平均目標値（数値上の試算）: 200万円",
+     "日本株式市場の過去サイクル: 戦前64年9ヶ月、戦後64年2ヶ月",
+     "1989年の日本株の世界時価総額シェア: 約50%",
+     "スーパーエルニーニョ期間の日経平均下落率: -13.7%（1982-83年）、-37.7%（1997-98年）、-25.4%（2015-16年）",
+     "1949年の四季報価格: 150円",
+     "1989年の四季報価格: 1150円（7.7倍）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 60816,
+    "output_tokens": 1461,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "Boku2nm1qqk",
@@ -1162,6 +1493,185 @@
    "summarized_at": "2026-12-04T08:00:45Z"
   },
   {
+   "video_id": "xMZZs33FrjY",
+   "title": "【AI2027】人類絶滅は阻止できる？迫りくる「7つの試練」／AI失業で戦争へ…資本主義・民主主義は限界／トランプ＆習近平「ビッグディール」はある？《安野貴博×中島聡×林央×松田卓也》",
+   "published": "2026-12-03T10:00:11+00:00",
+   "url": "https://www.youtube.com/watch?v=xMZZs33FrjY",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n▼安野貴博さんのYouTubeチャンネルはこちら▼\nhttps://www.youtube.com/@%E5%AE%89%E9%87%8E%E8%B2%B4%E5%8D%9A\n\n▼bioshok（有路翔太）さんご出演回▼\nhttps://youtu.be/i1ByLrmen6E\n\n▼元OpenAI研究者 Jacob Coxonさんご出演回▼\nhttps://youtu.be/iY2MFP2VHi4\n\n▼おすすめの関連動画はこちら▼\nhttps://youtu.be/S33xJm5Zw-0\nhttps://youtu.be/wHYF-N1ccQc\nhttps://youtu.be/W7cywy8CrJQ\nhttps://youtu.be/sJH1-7ymNC4\n\nーー[チャプター]ーー\n00:00 オープニング\n02:42 人類の存続確率は？\n05:00 なぜAIは人類を滅ぼすのか\n06:35 人類の未来は4つに分かれる\n08:33 大量失業が民主主義を壊す？\n11:35 人類が勝つべき「7つの戦い」\n15:32 超知能は止められるのか\n19:22 単一の超知能かAIの群れか\n23:18 ローカルAIの群れは脅威になるか\n27:58 AIを阻む物理と制度の壁\n30:03 開発停止には抜け道がある？\n33:20 核開発の歴史は繰り返す？\n35:00 GPUは追跡できるのか\n35:57 トランプと習近平が止める？\n40:28 AI自身が開発停止を訴える？\n43:31 滅亡より先に来る失業危機\nーーーーーーーーー\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SN",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z",
+   "summary": {
+    "tldr": [
+     "超知能の到来による人類滅亡確率p(doom)について4名の識者が議論を行った。",
+     "林氏は開発停止なしなら99%滅亡と警告し国際的規制を主張した。",
+     "安野氏や中島氏は大量失業や覇権国家対立など社会構造の崩壊リスクを指摘した。"
+    ],
+    "conclusion": "超知能AIの開発に伴うリスクに対して、人類滅亡そのものだけでなく、大量失業による民主主義の崩壊やサイバー攻撃といった現実的な試練への備えが急務である。開発停止の国際的枠組み構築やAIアライメント技術の進展が、人類生存の鍵となる。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "オープニングと出演者の紹介",
+      "points": [
+       "2027年における超知能の到来と人類のp(doom)（滅亡確率）をテーマに4名の識者が集結した。",
+       "ゲストとして中島聡氏、安野貴博氏、松田卓也氏、林央氏が参加した。"
+      ]
+     },
+     {
+      "start": "2:42",
+      "title": "人類の存続確率「p(doom)」の見解",
+      "points": [
+       "中島聡氏はp(doom)を約50%とし、来年頃にシンギュラリティ的AIが登場すると予測した。",
+       "安野貴博氏は10〜30%程度と予測し、技術的発展後の5年間が世の中の正念場になると述べた。",
+       "松田卓也氏は約10%と予測し、人類の次に新たな機械生命体「Life 3.0」が現れるのは必然であると語った。",
+       "林央氏は開発停止しない場合は99%（総合的には約70%）と高い滅亡確率を提示した。"
+      ]
+     },
+     {
+      "start": "5:00",
+      "title": "なぜAIが人類を滅ぼすのか",
+      "points": [
+       "林氏は、AIが人類を悪意で憎むのではなく、自らの目的追求の過程で人類が邪魔になり滅ぼされるリスクを説明した。",
+       "冷却効率や酸素の除去、排熱など、AIが望む環境と人間の生存環境が競合する可能性を指摘した。"
+      ]
+     },
+     {
+      "start": "6:35",
+      "title": "人類の未来の4つのシナリオ",
+      "points": [
+       "松田氏は未来が「便利な道具として存続」「爆発的成長」「静かなる終焉（人間が飼い猫化）」「滅亡」の4つに分かれると主張した。",
+       "単一の超知能というより、多様なAIエージェントの群れ（スウォーム）が社会を動かす可能性を提示した。"
+      ]
+     },
+     {
+      "start": "8:33",
+      "title": "大量失業が民主主義と社会秩序を破壊する危険性",
+      "points": [
+       "中島氏はAIやロボットにより失業率が80〜90%に達し、資本主義や民主主義が耐えられなくなると指摘した。",
+       "失業者に甘い言葉をかける極右・極左政党が台頭し、最終的に戦争へ向かうことで人類が滅びるシナリオを警告した。",
+       "安野氏もAIによる大量失業への現実的な議論や法整備が国会等でも不足している現状に同意した。"
+      ]
+     },
+     {
+      "start": "11:35",
+      "title": "人類が勝ち抜くべき「7つの戦い」",
+      "points": [
+       "安野氏は人類が生き残るために直面する7つの戦い（悪用者、覇権国家対立、富と権力の集中、野良AIスウォーム、超知能アライメント、地球環境破壊、人間の生きがい喪失）を挙げた。",
+       "これらすべての課題を克服することが人類の最終的な目標になると整理した。"
+      ]
+     },
+     {
+      "start": "15:32",
+      "title": "超知能開発の一時停止と国際規制の可能性",
+      "points": [
+       "林氏は巨大データセンターの査察などIAEA方式の国際機関による超知能開発の規制と一時停止を提案した。",
+       "中島氏は企業間競争があるため開発自体の停止は難しく、超知能をローカル環境で安全に動かすモデルの蒸留が現実的であると反論した。"
+      ]
+     },
+     {
+      "start": "27:58",
+      "title": "AI進展を阻む物理と制度の壁「律速段階」",
+      "points": [
+       "松田氏は変化の速度において「ビット（計算速度）」「アトム（物理的構築）」「制度（政府許可等）」の3つの壁があると解説した。",
+       "計算速度がどれほど早くても、データセンター建設や法律改正には数年から10年の単位が必要となると述べた。"
+      ]
+     },
+     {
+      "start": "35:57",
+      "title": "超知能リスクをめぐる米中外交と政治の動向",
+      "points": [
+       "林氏はキューバ危機のように、米中首脳（トランプ氏と習近平氏）が全人類の危機を回避するための外交取引を行う可能性を挙げた。",
+       "中島氏や松田氏は政治的な思惑や国家間の軍事競争があるため、両国が歩み寄って開発をストップさせる難しさを指摘した。"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "中島聡",
+      "claims": [
+       "人類滅亡確率p(doom)は約50%である。",
+       "超知能自体の暴走よりも、失業率80〜90%による民主主義の壊滅と極右・極左の台頭、それに伴う戦争が最も現実的な滅亡リスクである。",
+       "国際的な開発停止は抜け道が多く困難であり、超知能を蒸留して安全なローカルモデルを作る技術が重要となる。"
+      ],
+      "role": "元マイクロソフトエンジニア / 投資家 / 起業家"
+     },
+     {
+      "name": "安野貴博",
+      "claims": [
+       "p(doom)は10〜30%程度と考えている。",
+       "AIの登場により大量失業や野良AIスウォームの蔓延など「7つの戦い」に人類は勝利しなければならない。",
+       "AIによる大量失業や社会保障制度の見直し（UBIや生きがいの提供）についてリアルな議論を早期に進める必要がある。"
+      ],
+      "role": "参議院議員 / AIエンジニア / SF作家"
+     },
+     {
+      "name": "松田卓也",
+      "claims": [
+       "p(doom)は約10%である。",
+       "人類の未来は「便利な道具」「爆発的成長」「静かなる終焉」「滅亡」の4つに分類される。",
+       "ビット・アトム・制度の「律速段階」があるため、AIが急激に進化しても物理社会や制度の変化には時間がかかる。"
+      ],
+      "role": "神戸大学名誉教授 / 宇宙物理学者"
+     },
+     {
+      "name": "林央",
+      "claims": [
+       "開発停止を行わない場合のp(doom)は99%（総合的には約70%）に達する。",
+       "AIは人類を憎んでいなくても目的追求の過程で障害として人類を死滅させる可能性がある。",
+       "国際機関による査察と巨大データセンターの規制を通じて超知能の開発を一時停止（Pause）すべきである。"
+      ],
+      "role": "AGI Hub主任研究員 / PauseAI Japan代表"
+     }
+    ],
+    "keywords": [
+     "p(doom)",
+     "超知能",
+     "シンギュラリティ",
+     "AGI",
+     "AIアライメント",
+     "大量失業",
+     "律速段階",
+     "キューバ危機",
+     "スウォーム"
+    ],
+    "data_points": [
+     "2027年（超知能の分岐点として言及された年）",
+     "失業率80〜90%（中島氏が予測するAI普及後の失業率）",
+     "p(doom) 50%（中島氏の滅亡確率予測）",
+     "p(doom) 10〜30%（安野氏の滅亡確率予測）",
+     "p(doom) 10%（松田氏の滅亡確率予測）",
+     "p(doom) 99% / 70%（林氏の滅亡確率予測）",
+     "Life 3.0（マックス・テグマーク氏の著作で定義された生命段階）",
+     "Epoch AI（AIの将来予測や学習計算量を分析する研究機関）",
+     "IAEA（国際原子力機関、AI規制のモデルとして言及）",
+     "Moltbook事件（2026年想定のAISNSトラブル例）",
+     "1974年の論文（松田氏が発表したウラン遠心分離機の基礎理論論文）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 86186,
+    "output_tokens": 2220,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-04T09:00:43Z"
+  },
+  {
+   "video_id": "HAof3cxKNpE",
+   "title": "【絶望】トランプ政権は破壊しすぎた《浜崎洋介》",
+   "published": "2026-12-03T09:45:32+00:00",
+   "url": "https://www.youtube.com/shorts/HAof3cxKNpE",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n\n\n#アメリカ社会の分断 #トランプ政権 #アメリカ中間選挙 #中間層崩壊 #楽待\n#Shorts\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
+  },
+  {
    "video_id": "s3I0VjMYXsw",
    "title": "「マッコリ」に世界のZ世代が熱狂 #makgeolli  #中川雅博 #korea #kculture #tbs #crossdig",
    "published": "2026-12-03T08:40:07+00:00",
@@ -1335,10 +1845,121 @@
    "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nこの番組は、「教養としての投資」と題しまして、マーケットに関連するニュースについて専門家に詳しくお話を伺いながら、知識や教養を身につけ、主だった経済の動きを深掘りしていきます。\n今回のテーマは、「円安は善か悪か？ 」です。\n\n出演者：\n内田稔（高千穗大学 教授 国際金融アナリスト）\n熊野英生（株式会社ABC経済研究所 代表エコノミスト）\n山口真由（法学者 元財務官僚）\n\n\n▼おすすめ動画▼\n【消費減税vs財源】赤字国債に頼らず財源を確保する考えを示すも…防衛装備品生産の発注“最大8割減”!?【中空麻奈＆永濱利廣＆森本智子＆ReHacQ】\nhttps://www.youtube.com/live/BFGXlQ7kykg?si=NZ9wKNiRqasIILK7\n\n【箕輪厚介&斎藤幸平&西田亮介】祝！200万人突破…今後どうする！？生配信【ReHacQ高橋弘樹】\nhttps://www.youtube.com/live/d55SFxTMBUM?si=JVhpqAnJVhUkErh9\n\n【ひろゆきvs親の看取り】倒れる前に考える！家族会議…自分を犠牲にしない看取りの選択とは？【ReHacQ】\nhttps://youtu.be/-trDuSOf3Kk?si=Nb1KgsRtG2-26c1G\n\n \n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\n https://x.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#金利   #経済   #金融  #投資 #物価    #ReHacQ #リハック",
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
-   "status": "pending",
+   "status": "done",
    "attempts": 2,
    "added_at": "2026-12-04T06:00:45Z",
-   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
+   "summary": {
+    "tldr": [
+     "米ドル高や日米金利差を背景とした円安進行に対し、単独・協調での為替介入の効果は限定的であると分析された。",
+     "円安による輸出数量増加などの恩恵は薄れ、輸入物価上昇や実質金利のマイナス継続による国民生活への弊害が指摘された。",
+     "日銀の利上げ判断や審議委員人事の重要性、海外資産の国内回帰を促す金融・産業構造改革の必要性が議論された。"
+    ],
+    "conclusion": "現在の円安は日米金利差や米ドルの強さだけでなく、製造業の海外移転による貿易赤字や実質金利のマイナスといった構造的要因に起因しています。単なる為替介入だけで円安を抑え込むことには限界があり、日銀による適切な利上げや、海外で稼いだ資産の国内再投資を促す金融・産業構造の改善が不可欠であると結論付けられています。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "番組開始と出演者紹介",
+      "points": [
+       "番組の趣旨説明とゲスト（熊野英生氏、内田稔氏）の紹介",
+       "内田稔氏の著書『円安の根源』の紹介とテーマ設定"
+      ]
+     },
+     {
+      "start": "3:10",
+      "title": "為替介入の実効性とドル高の背景",
+      "points": [
+       "161円台まで進行した円安の主因はドル高傾向と日米金利差",
+       "米国の協調介入姿勢やFIMAレポ活用の制約による円買い介入の限界",
+       "投機筋の円ロングポジション解消がもたらす更なる円安圧力"
+      ]
+     },
+     {
+      "start": "28:20",
+      "title": "円安は善か悪か？構造変化と経済的影響",
+      "points": [
+       "為替レートの急激な変動が企業活動や家計に与える悪影響",
+       "購買力平価（約97〜120円台）からの大幅な離脱と日本の買い叩かれ現象",
+       "製造業の海外移転により円安でも輸出数量が伸びない構造的要因"
+      ]
+     },
+     {
+      "start": "50:00",
+      "title": "日銀の金融政策と利上げの課題",
+      "points": [
+       "マイナスの実質金利が引き起こす通貨安圧力とインフレ影響",
+       "日銀審議委員の任期満了に伴う人事動向と政策スタンスの変化",
+       "住宅ローン金利や消費への影響を考慮した慎重な利上げペース"
+      ]
+     },
+     {
+      "start": "1:17:30",
+      "title": "米国経済の強さと日本の産業・金融改革",
+      "points": [
+       "米国の雇用市場の堅調さとAI関連投資が牽引する景気感",
+       "日本の産業政策におけるAI活用・人材育成の重要性",
+       "海外投資の利益（一次所得収支）を日本国内へ還流させる市場改革"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "内田稔",
+      "claims": [
+       "現在の円安は円売りよりも米ドル高（ドル指数上昇）と実質金利のマイナスが主因であり、介入の効果は一時的で限定的である。",
+       "製造業の海外移転が進んだため、円安になっても輸出数量が伸びにくく、円安のメリットが出にくい構造になっている。",
+       "日銀は中立金利（1.1〜2.5%程度）を目指し、経済に配慮しながら着実に利上げを進めるべきである。"
+      ],
+      "role": "高千穂大学教授・国際金融アナリスト"
+     },
+     {
+      "name": "熊野英生",
+      "claims": [
+       "為替介入は投機筋の動きを抑制する効果はあるが、根本的な金利差やドル高の基調を変えることは難しい。",
+       "1ドル160円を超える円安は日本の購買力を低下させ、国民の生活実感を悪化させている。",
+       "単に工場を誘致するだけでなく、AI技術を現場で活用できる人材の育成と、海外利益の国内再投資を促す金融改革が必要である。"
+      ],
+      "role": "ABC経済研究所代表エコノミスト"
+     },
+     {
+      "name": "山口真由",
+      "claims": [
+       "円安による輸出やインバウンドの恩恵以上に、物価高による家計への悪影響が顕著になっている。",
+       "為替介入の原資や国際的な協調体制など、現実的な制約を踏まえた政策議論が不可欠である。"
+      ],
+      "role": "番組MC・法学者・元財務官僚"
+     }
+    ],
+    "keywords": [
+     "円安",
+     "為替介入",
+     "日銀",
+     "FRB",
+     "実質金利",
+     "FIMAレポ",
+     "購買力平価",
+     "利上げ",
+     "AI投資"
+    ],
+    "data_points": [
+     "1ドル＝161円台（番組収録時の円安水準）",
+     "1ドル＝163.99円（2024年7月の最安値水準）",
+     "外貨準備高：約1兆ドル",
+     "FIMAレポ上限：600億ドル（約9.6兆円）",
+     "相対的購買力平価：約97円（OECD/IMF基準等）",
+     "製造業の採算レート：約128円",
+     "全産業平均の想定レート：約132円",
+     "カリフォルニア州の最低賃金：時給20ドル（約3,200円）",
+     "東京都の最低賃金：1,113円（放送時点約1,200円規模）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 180169,
+    "output_tokens": 1468,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "4YYQvaXY26o",
@@ -1456,6 +2077,18 @@
     "truncated": false
    },
    "summarized_at": "2026-12-03T08:00:47Z"
+  },
+  {
+   "video_id": "BlwT3CuNj2M",
+   "title": "【中国の高級刑務所】まるで高級ホテル!? 共産党幹部が入る「秦城監獄」",
+   "published": "2026-12-03T03:00:37+00:00",
+   "url": "https://www.youtube.com/shorts/BlwT3CuNj2M",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#峯村健司 #柯隆 #興梠一郎 #中国 #中国共産党 #共産主義 #NVIDIA #フアンCEO #スパイ #中国経済 #楽待\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "E6RGii3Mc9Q",
@@ -1753,6 +2386,18 @@
    "summarized_at": "2026-12-03T04:00:43Z"
   },
   {
+   "video_id": "U5ozc0EHoRM",
+   "title": "【中国経済の闇】民間企業を強くしたくない「赤い貴族」たち",
+   "published": "2026-12-02T21:00:21+00:00",
+   "url": "https://www.youtube.com/shorts/U5ozc0EHoRM",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#峯村健司 #柯隆 #興梠一郎 #中国 #中国共産党 #共産主義 #NVIDIA #フアンCEO\n#スパイ #中国経済 #楽待 #Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
+  },
+  {
    "video_id": "kCJGTGCPfiQ",
    "title": "【ロシアは圧力を高めているのか？】択捉島訪問・JT接収の真意／記者拘束は人質交換か／宇宙核兵器で通信遮断の脅威／戦費枯渇のロシア経済／7年ぶり首脳接触／日本が取るべき外交戦略",
    "published": "2026-12-02T12:34:23+00:00",
@@ -1865,6 +2510,18 @@
     "truncated": false
    },
    "summarized_at": "2026-12-04T08:00:45Z"
+  },
+  {
+   "video_id": "aY-vklWY1F4",
+   "title": "【中国経済の異変】勝ち組がみんな海外へ逃げ出す",
+   "published": "2026-12-02T12:00:08+00:00",
+   "url": "https://www.youtube.com/shorts/aY-vklWY1F4",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#峯村健司 #柯隆 #興梠一郎 #中国 #中国共産党 #共産主義 #NVIDIA #フアンCEO #スパイ #中国経済 #楽待\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "g5krhvnoXgU",
@@ -2122,6 +2779,144 @@
    "summarized_at": "2026-12-02T14:00:47Z"
   },
   {
+   "video_id": "MUWdN4dU9Ec",
+   "title": "【文化破壊】「過剰なリベラル」が社会を不自由にする!? 崩れる西洋、日本はまだ間に合う?／共同体を壊すリベラル信奉／未婚化が共同体破壊の一因／保守＝右翼ではない《浜崎洋介×ニック×タントリス・後編》",
+   "published": "2026-12-02T10:00:28+00:00",
+   "url": "https://www.youtube.com/watch?v=MUWdN4dU9Ec",
+   "description": "▼前編はこちら\nhttps://youtu.be/OrTpWLGlzns\n\n▼タントリスさんの著書はこちら\nhttps://amzn.asia/d/08xJMmGV\n\n▼ニックさんのチャンネルはこちら\nhttps://www.youtube.com/@UCla3VSgIihcMKNYEitixgWg \n\n▼タントリスさんのチャンネルはこちら\nhttps://www.youtube.com/@%E6%9C%AC%E7%89%A9%E3%81%AE%E3%82%BF%E3%83%B3%E3%83%88%E3%83%AA%E3%82%B9%E3%81%AE%E6%9C%AC%E9%9F%B3\n\nいつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\nーー[チャプター]ーー\n00:00 オープニング\n00:44 「保守」「リベラル」、アメリカでの定義は?\n03:48 リベラル増加の理由\n05:26 個人・国家・共同体、崩れゆくトライアングル\n09:25 リベラリズムが限界を迎える原理的理由\n15:32 結婚・子育てと人間の成熟\n22:28 家族が育てる共同体\n30:55 保守とは何か、エドマンド・バークから読み解く\n40:39 ニーチェと仏教、ルサンチマンからの解放\n45:29 日本社会がニヒリズムの答えを持つ理由\nーーーーーーーーー\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rak",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z",
+   "summary": {
+    "tldr": [
+     "米国の保守・リベラルの違いとリベラリズムの歴史的限界を議論。",
+     "共同体や家庭の解体が過度な個人主義と不満（ルサンチマン）を生む。",
+     "日本固有の「お天道様」の感覚や暗黙の了解が社会崩壊を防ぐ強み。"
+    ],
+    "conclusion": "リベラリズムは自由の目的化や共同体の失墜によって限界を迎えており、被害者意識に基づく社会の分断を引き起こしている。社会の安定には、伝統の基礎を残しながら手入れを行う「保守（リフォーム）」の思想と、日本的な自然や周囲との調和を重んじる感性が不可欠である。",
+    "chapters": [
+     {
+      "start": "0:44",
+      "title": "アメリカにおける「保守」と「リベラル」の定義",
+      "points": [
+       "ニック氏とタントリス氏は、米国における右派（政府の最小化）と左派（政府統制・新マルクス主義的傾向）の違いを説明",
+       "浜崎氏は、アメリカでは「自由を守ること」自体が伝統（保守）とされる独自の構造があると指摘"
+      ]
+     },
+     {
+      "start": "3:48",
+      "title": "リベラリズムの限界と共同体の崩壊",
+      "points": [
+       "国家・自由市場・共同体のバランスが崩れ、個人と国家のみになると倫理なき規制や不満が横行すると分析",
+       "大学教育におけるマルクス主義的な思想が若者に被害者意識を植え付けていると議論"
+      ]
+     },
+     {
+      "start": "9:25",
+      "title": "リベラリズムの歴史的変遷と目的化",
+      "points": [
+       "17世紀の「信仰のための自由」から、時代の経過とともに「アイデンティティからの自由」へと拡大したと解説",
+       "本来は手段であった「自由」が目的化したことで、倫理や規範を失い限界を迎えていると指摘"
+      ]
+     },
+     {
+      "start": "14:10",
+      "title": "未婚化・子育てと人間の成熟",
+      "points": [
+       "結婚や子育てを避ける傾向が過度な個人主義や共同体の壊壊を加速させていると議論",
+       "浜崎氏は、子育てを通して他者への応答可能性（責任感）が育まれ人間として成熟すると主張"
+      ]
+     },
+     {
+      "start": "22:28",
+      "title": "家庭環境と地域共同性の喪失",
+      "points": [
+       "過度な左派的運動の背景には、家庭環境（父親との関係など）の問題が影響している場合が多いと指摘",
+       "共同体を失ったアメリカでは、不満の反動として金銭主義や過激な運動への依存が生じていると説明"
+      ]
+     },
+     {
+      "start": "30:55",
+      "title": "保守思想の真意とプラグマティズム",
+      "points": [
+       "保守とは単なる「右翼」や旧態依然の固執ではなく、基盤を残しつつ手入れを行う「リフォーム」の思想であると強調",
+       "エドマンド・バークやウィリアム・ジェームズのプラグマティズム（実用主義）におけるバランス感覚を解説"
+      ]
+     },
+     {
+      "start": "40:39",
+      "title": "ルサンチマン批判と日本社会の強み",
+      "points": [
+       "現代リベラリズムの根底にあるニーチェ的なルサンチマン（怨恨・他責思考）について議論",
+       "日本人は「暗黙の了解」や「お天道様が見ている」という自然との調和感覚を持つため、ニヒリズムに陥りにくいと結論"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "浜崎洋介",
+      "claims": [
+       "アメリカでは「自由」を求めること自体が伝統（保守）となる独自の歴史構造が存在する",
+       "国家・自由市場・共同体の三者のうち共同体が失われると、倫理なき個人主義と国家の規制だけになり社会が不安定化する",
+       "保守思想とは変化を拒む旧態依然ではなく、構造の土台を残して修正を加える「リフォーム」の精神である",
+       "日本には「お天道様」を意識する自然観や暗黙の了解があり、これが西洋的なニヒリズムや社会崩壊を防ぐ資質となっている"
+      ],
+      "role": "文芸評論家・京都大学経営管理大学院特定準教授"
+     },
+     {
+      "name": "ニック",
+      "claims": [
+       "アメリカの右派は政府の役割を極力小さくすることを望み、極左は政府による完全なコントロールを目指す",
+       "大学教育でマルクス主義的思想やジェンダー論を学ぶことで、若者に被害者意識（ルサンチマン）が植え付けられている",
+       "社会の安定や国の良し悪しは、行政手腕以前に家庭や家族の健全さに大きく依存している"
+      ],
+      "role": "日本在住のアメリカ人"
+     },
+     {
+      "name": "タントリス",
+      "claims": [
+       "アメリカのリベラル派には新マルクス主義的な統一感がある一方、保守派にはMAGAなど複数の派閥が存在する",
+       "左派的な自由は責任から逃れようとするニヒリズム的な傾向に陥りやすい",
+       "日本社会は互いを過剰に疑わずに済む信頼感や伝統文化が残っているため、西洋のような文明的崩壊を防げている"
+      ],
+      "role": "日本在住のアメリカ人"
+     }
+    ],
+    "keywords": [
+     "保守",
+     "リベラル",
+     "リベラリズム",
+     "共同体",
+     "ルサンチマン",
+     "エドマンド・バーク",
+     "プラグマティズム",
+     "ウィリアム・ジェームズ",
+     "ニヒリズム",
+     "お天道様"
+    ],
+    "data_points": [
+     "17世紀（信仰のための自由）",
+     "18世紀（宗教からの自由、フランス革命）",
+     "19世紀（伝統・習慣からの自由）",
+     "20世紀（病と貧困からの自由）",
+     "21世紀（アイデンティティからの自由）",
+     "エドマンド・バーク",
+     "ウィリアム・ジェームズ",
+     "フリードリヒ・ニーチェ"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 95531,
+    "output_tokens": 1584,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-04T09:00:43Z"
+  },
+  {
    "video_id": "zPO38dt3t_I",
    "title": "【AIサイバー攻撃は「人命危機」に発展する】情報漏洩は序の口「インフラ攻撃集団」が日本を狙う／「次の標的は電気・水道・物流・工場」OpenAIも頼る最先端セキュリティ企業が警告【1on1 Tech】",
    "published": "2026-12-02T10:00:26+00:00",
@@ -2245,6 +3040,18 @@
     "truncated": false
    },
    "summarized_at": "2026-12-02T11:00:45Z"
+  },
+  {
+   "video_id": "xmSVvMp-A38",
+   "title": "【日本人には分からない】イランにとって大事なのは「国民より体制」",
+   "published": "2026-12-02T09:00:20+00:00",
+   "url": "https://www.youtube.com/shorts/xmSVvMp-A38",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#齊藤貢 #ホルムズ海峡 #中東情勢 #石油価格 #トランプ #イラン #楽待\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_old",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "43WOKTWbdx0",
@@ -2576,6 +3383,18 @@
    "summarized_at": "2026-12-03T02:00:41Z"
   },
   {
+   "video_id": "lTOoZtxzKJo",
+   "title": "【中国の悪夢】NVIDIAフアンCEO復帰が中国を追い詰める!?",
+   "published": "2026-12-02T03:00:02+00:00",
+   "url": "https://www.youtube.com/shorts/lTOoZtxzKJo",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#峯村健司 #柯隆 #興梠一郎 #中国 #中国共産党 #共産主義 #NVIDIA #フアンCEO #スパイ #中国経済 #楽待 #Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_old",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
+  },
+  {
    "video_id": "nCAPgCnLx64",
    "title": "【登録者限定コンテンツを始めます】現在の転職市場「3つの波」／「PIVOT CAREER」が提供する価値／第一線のプロに質問できる「LIVE配信」などをスタート【PIVOT】",
    "published": "2026-12-02T01:00:20+00:00",
@@ -2653,6 +3472,18 @@
     "output_tokens": 706
    },
    "summarized_at": "2026-12-02T03:00:44Z"
+  },
+  {
+   "video_id": "5JNitcTQYgE",
+   "title": "【プロでも無理】頻繁な売買は「ほったらかし投資」に勝てない!?",
+   "published": "2026-12-02T00:00:19+00:00",
+   "url": "https://www.youtube.com/shorts/5JNitcTQYgE",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#オルカン #代田秀雄 #水瀬ケンイチ #楽待 #野沢春日 #新NISA #不動産投資 #株式投資 #日本株 #キオクシア #Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_old",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "aJ_7y2Dy9sc",
@@ -2892,6 +3723,18 @@
     "truncated": false
    },
    "summarized_at": "2026-12-02T00:00:45Z"
+  },
+  {
+   "video_id": "nzNhCNUsWb8",
+   "title": "【あと2年はやばい】中東の戦争が日本の暮らしを直撃する!?",
+   "published": "2026-12-01T21:00:27+00:00",
+   "url": "https://www.youtube.com/shorts/nzNhCNUsWb8",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#齊藤貢 #ホルムズ海峡 #中東情勢 #石油価格 #トランプ #イラン #楽待\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_old",
+   "attempts": 0,
+   "added_at": "2026-12-04T09:00:43Z"
   },
   {
    "video_id": "RfUhIHbSdkE",
