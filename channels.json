@@ -16,5 +16,11 @@
     "name": "ReHacQ",
     "handle": "@rehacq",
     "channel_id_hint": "UCG_oqDSlIYEspNpd2H4zWhw"
+  },
+  {
+    "key": "rakumachi",
+    "name": "楽待",
+    "handle": "@rakumachi",
+    "channel_id_hint": "UCPMJKbrxtpARoTd1b49iUvA"
   }
 ]

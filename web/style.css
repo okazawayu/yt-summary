@@ -1,7 +1,7 @@
 :root {
   --bg: #f6f6f3; --surface: #ffffff; --text: #16181d; --muted: #6b6f78; --line: #e4e3de;
   --accent: #c2410c; --accent-soft: #fdeee6; --chip: #ecebe6;
-  --c-tbs_bloomberg: #1d4ed8; --c-pivot: #b91c1c; --c-rehacq: #0f766e;
+  --c-tbs_bloomberg: #1d4ed8; --c-pivot: #b91c1c; --c-rehacq: #0f766e; --c-rakumachi: #c2410c;
   --radius: 14px;
   font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
   -webkit-text-size-adjust: 100%;
@@ -10,7 +10,7 @@
   :root {
     --bg: #0f1115; --surface: #181b21; --text: #e9eaee; --muted: #9298a3; --line: #2a2e36;
     --accent: #fb923c; --accent-soft: #3a2518; --chip: #232730;
-    --c-tbs_bloomberg: #60a5fa; --c-pivot: #f87171; --c-rehacq: #2dd4bf;
+    --c-tbs_bloomberg: #60a5fa; --c-pivot: #f87171; --c-rehacq: #2dd4bf; --c-rakumachi: #fb923c;
   }
 }
 * { box-sizing: border-box; }
