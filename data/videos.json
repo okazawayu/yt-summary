@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T10:00:45Z",
+ "updated_at": "2026-12-05T11:00:43Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,136 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "kglgPswMB9Y",
+   "title": "【AIの異常な進化】株価急落は「過剰反応」半導体はまだ足りない／リーマン予想解読の衝撃...世界崩壊のリスクとは／データセンター規制でもAI需要は続く《大川智弘の「不惑のマーケット」ゲスト：今井翔太》",
+   "published": "2026-12-05T10:00:09+00:00",
+   "url": "https://www.youtube.com/watch?v=kglgPswMB9Y",
+   "description": "▼撮影協力▼\n銀座VAULT（東京都中央区銀座7-6-11ミクニ銀座7ビル702）\nhttps://barginzavault.jp/\n\nいつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\nーー[チャプター]ーー\n00:00 オープニング\n03:00 強化学習からAI研究へのルーツ\n06:27 半導体株乱高下の本当の理由\n08:19 技術側からみたGPU需要の実態\n17:53 RSIと「知能の壁」が崩れる恐怖\n30:17 データセンター規制と米中AI覇権争い\n37:26 AIが生物兵器を設計する時代のリスク\nーーーーーーーーー\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#大川智宏 #今井翔太 #松尾英里子 #AI #半導体 #楽待 \n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証す",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-05T11:00:43Z",
+   "summary": {
+    "tldr": [
+     "AI研究者の今井翔太氏が動画・科学領域におけるAIのスケーリング法則とGPU需要の持続性を解説。",
+     "再帰的自己改善やP対NP問題の解決によるサイバー・生物兵器リスクなどAIの進化がもたらす恐怖に言及。",
+     "米中覇権争いやデータセンター規制がある中でも、安全保障観点から長期的なAI投資需要は続くとの見解を示す。"
+    ],
+    "conclusion": "AIのスケーリング法則は言語分野にとどまらず、画像・動画生成や科学研究、物理制御の領域へも波及しており、GPUやデータセンターに対する需要は根強く存在します。一方で、AIによる再帰的自己改善や暗号解読リスク、生物兵器設計などの脅威は深刻であり、技術進展に伴う国際的な安全基準とガバナンスの構築が不可欠であると結論づけています。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "オープニング・ゲスト紹介",
+      "points": [
+       "ゲストとしてAI研究者の今井翔太氏が登場",
+       "強化学習やゲーム（ポケモン、FF14）を背景とした研究活動の経歴を紹介",
+       "株式市場とAI技術研究の視点の違いについて言及"
+      ]
+     },
+     {
+      "start": "6:15",
+      "title": "半導体株急落の背景",
+      "points": [
+       "NVIDIA株をはじめとする半導体株の急落・乱高下の背景を分析",
+       "CoreWeaveなどのネオクラウド事業者の過剰投資懸念や中間選挙・規制問題が重なった影響を指摘",
+       "市場の心理的な過剰反応と需要そのものの持続性について議論"
+      ]
+     },
+     {
+      "start": "8:19",
+      "title": "技術者から見るAIの現状とスケーリング法則",
+      "points": [
+       "2020年にOpenAIが提唱した「スケーリング法則」を解説",
+       "モデル規模・データ量・計算資源（GPU）を増やすことで能力が向上するメカニズム",
+       "言語生成だけでなく動画・ロボット制御・科学研究へのスケーリングの広がり"
+      ]
+     },
+     {
+      "start": "17:53",
+      "title": "株価と技術のズレ・RSI（再帰的自己改善）の衝撃",
+      "points": [
+       "DeepSeek問題など市場の評価と技術の実態に生じるズレを指摘",
+       "AIがAI自身を改良して賢くなる「RSI（Recursive Self-Improvement）」の進展",
+       "従来の予測を超えるスピードで進化するAIに対する研究者の懸念"
+      ]
+     },
+     {
+      "start": "23:40",
+      "title": "P対NP問題と社会崩壊の脅威",
+      "points": [
+       "リーマン予想やP対NP問題などのミレニアム問題とAIの能力",
+       "暗号解読が現実化した場合に生じるサイバーセキュリティの完全崩壊リスク",
+       "知能の壁が取り払われることによる社会の脆弱化"
+      ]
+     },
+     {
+      "start": "30:17",
+      "title": "データセンター規制と米中AI競争の行方",
+      "points": [
+       "米国での送電・電力問題やデータセンター建設規制の動き",
+       "中国による国家戦略としてのデータセンター・AIインフラ整備",
+       "安全保障の観点からデータセンター構築の必要性が継続する理由"
+      ]
+     },
+     {
+      "start": "37:26",
+      "title": "AIによる生物兵器リスクと国際的な規律",
+      "points": [
+       "AIが未知のウイルスや生物兵器の設計図を出力できる危険性",
+       "遺伝子合成業者やAI開発企業による自主的なスクリーニングと連盟の動き",
+       "米中などの政治レベルにおけるAI安全協定の重要性"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "今井翔太",
+      "claims": [
+       "スケーリング法則は言語AIだけでなく、画像・動画・ロボティクス・科学研究などAIのあらゆる領域に適用できる。",
+       "AIが自分自身を改良するRSI（再帰的自己改善）や超難問の解決が進むことで、社会のセキュリティ前提が崩壊するリスクがある。",
+       "AI需要は単なる経済的成功だけでなく、安全保障や防衛の観点から長期的かつ不可避に継続する。"
+      ],
+      "role": "AI研究者・北陸先端科学技術大学院大学 教授"
+     },
+     {
+      "name": "大川智宏",
+      "claims": [
+       "半導体株の急落は個別企業の失速ではなく、複数の懸念材料と市場の過剰反応が重なった結果である。",
+       "株価や市場のセンチメントと実際のAI技術進歩のスピードには往々にしてギャップが存在する。",
+       "規制やインフラ問題による一時的な停滞があっても、米中覇権争いの中でインフラ投資自体が止まることは考えにくい。"
+      ],
+      "role": "智剣・Oskarグループ CEO 兼 主席ストラテジスト"
+     }
+    ],
+    "keywords": [
+     "AI",
+     "半導体",
+     "GPU",
+     "スケーリング法則",
+     "RSI",
+     "P対NP問題",
+     "データセンター",
+     "サイバー攻撃",
+     "生物兵器"
+    ],
+    "data_points": [
+     "2020年（OpenAIによるスケーリング法則論文発表）",
+     "167年間未解読の数学難問（リーマン予想）",
+     "19の組織（1つのAIが同時にサイバー攻撃を行ったとされる実例）",
+     "Palo Alto Networks（サイバーセキュリティ企業）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 77220,
+    "output_tokens": 1433,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-05T11:00:43Z"
+  },
   {
    "video_id": "YnzopgC-rGE",
    "title": "【カリスマCEOの罠】社長がやらかすと株主も巻き添え!?",
@@ -3844,6 +3974,19 @@
     "truncated": false
    },
    "summarized_at": "2026-12-03T08:00:47Z"
+  },
+  {
+   "video_id": "ZY_aEzeNGWc",
+   "title": "【吉本ばななvs壇蜜】家族の圧力が重い！？実家脱出で気づいた距離感…“過干渉”に悩んだ日々とは？【ReHacQ】",
+   "published": "2026-12-03T04:00:53+00:00",
+   "url": "https://www.youtube.com/watch?v=ZY_aEzeNGWc",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nこの番組は、「スナック壇蜜」。\nゲストの皆さまがずっと気になっていたことや、最近の悩みについて、\n掘り下げたり、寄り添ったりする番組です。\n\n出演者：\n吉本ばなな（作家）\n壇蜜（タレント）\n\n▼おすすめ動画▼\n【ひろゆきvs親の看取り】子供の責任はどこまで？自分を守る…親との別れ方とは？【ReHacQ】\nhttps://youtu.be/2KpUZaAqmyU\n\n【清水宏保vs田中渓】緊張は消さなくて良い？世界一が実践！金メダリストの本番力とは？【ReHacQ】\nhttps://youtu.be/3K9LsvR2UVI\n\n【動画戦略vs企業PR】商品は売り込まない！？老舗書店「有隣堂」…企業動画の勝ち筋とは？【有隣堂＆ReHacQ】\nhttps://youtu.be/vs8fCPkdYcM\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#家族 #note  #依存  # #ReHacQ #リハック #ねずみ #ネコ",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 1,
+   "added_at": "2026-12-05T11:00:43Z",
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
   },
   {
    "video_id": "BlwT3CuNj2M",
