@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T13:00:47Z",
+ "updated_at": "2026-12-07T14:00:44Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "v_KAxxmkNGg",
+   "title": "【8日12:00〜生配信】シュワーボ東京 昇格の秘訣＆日本代表スペイン人コーチ分析【ミムラユウスケ×Leo the football】",
+   "published": "2026-12-07T12:55:38+00:00",
+   "url": "https://www.youtube.com/watch?v=v_KAxxmkNGg",
+   "description": "8日（火）12:00~の生配信では、快進撃を続けるシュワーボ東京の分析を行います。2023年から連続で昇格を続け、12月5日には2027年シーズン関東リーグ2部に昇格を決めました。なぜ、シュワーボは昇格し続けられるのか？ 監督でオーナーのLeo the football氏、ミムラユウスケ氏と徹底分析を行います。「通知をONにする」ボタンより登録してお待ちください。\n\n＜ゲスト＞\nミムラユウスケ｜スポーツライター\n2006年7月にスポーツライターとしての活動をはじめ、2009年1月にドイツへ渡る。ドイツを中心にヨーロッパで取材。2016年9月22日より、拠点を再び日本に移す。\n\nLeo the football｜シュワーボ東京監督\n1986年福島生まれ。YouTubeのチャンネル登録者数は30万人を超える。自身で立ち上げた東京都社会人サッカーチーム「シュワーボ東京」の代表監督。\n\n#シュワーボ東京 #レオザ #ミムラユウスケ #サッカー #football #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-07T14:00:44Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
+  },
   {
    "video_id": "StXDrBacgec",
    "title": "【魔の1月到来か】NVIDIA一強はいつまで続く？／Anthropic・OpenAI・Google・Meta...最新AI勢力図を解説／半導体3つの逆風とは《大川智弘×今井翔太：不惑のマーケット》",
@@ -642,7 +655,7 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 2,
+   "attempts": 3,
    "added_at": "2026-12-07T11:00:45Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
