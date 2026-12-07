@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T12:00:56Z",
+ "updated_at": "2026-12-07T13:00:47Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,152 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "StXDrBacgec",
+   "title": "【魔の1月到来か】NVIDIA一強はいつまで続く？／Anthropic・OpenAI・Google・Meta...最新AI勢力図を解説／半導体3つの逆風とは《大川智弘×今井翔太：不惑のマーケット》",
+   "published": "2026-12-07T12:00:07+00:00",
+   "url": "https://www.youtube.com/watch?v=StXDrBacgec",
+   "description": "▼前編はこちら▼\nhttps://youtu.be/kglgPswMB9Y\n\n▼撮影協力▼\n銀座VAULT（東京都中央区銀座7-6-11ミクニ銀座7ビル702）\nhttps://barginzavault.jp/\n\nいつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\nーー[チャプター]ーー\n00:00 オープニング\n02:30 NVIDIAにとってフアンCEOが唯一無二の理由\n06:19 AIが半導体設計を侵食する?\n09:16 制裁が中国半導体を強くする\n15:14 OpenAI vs Anthropic\n23:04 AI業界の勢力図、Googleが優位を保つ理由\n31:47 来年1月 ハイテク株に迫る3つの逆風\nーーーーーーーーー\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#大川智宏 #今井翔太 #松尾英里子 #AI #半導体 #NVIDIA #OpenAI #Anthropic #楽待\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-07T13:00:47Z",
+   "summary": {
+    "tldr": [
+     "NVIDIAの強みはフアンCEOの求心力と総合力だが政治リスクや競合の台頭が懸念される。",
+     "米国の対中規制は短期的措置だが長期的には中国の半導体自立を加速させるリスクがある。",
+     "AI業界はモデル開発単体での収益化が難しくアライメントや独自応用を持つ企業が優位となる。"
+    ],
+    "conclusion": "AIおよび半導体業界では、単なる技術力やモデル性能だけでなく、AIアライメント（安全性調整）の精度やユーザーを囲い込む独自サービス構造が収益性を左右します。短期的には米国の政治的規制や1月の議会動向による市場の調整が予想されますが、長期的な技術需要は堅調であり、中国の国産化対応や各社のマネタイズ戦略によって業界勢力図が再編されていきます。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "NVIDIAにおけるフアンCEOの存在感と政治的リスク",
+      "points": [
+       "ジェンセン・フアンCEOは社内で「親父」のような存在であり、退任騒動時には技術中核層の辞職リスクが生じるほどの求心力を持つ。",
+       "フアンCEO不在時の顧客・関係企業への営業力損失や反路断絶への懸念が株価に影響を与えた。",
+       "1月の米議会開会に伴い、データセンター問題や対中問題でトランプ氏や関連企業への追及が強まる政治リスクが存在する。"
+      ]
+     },
+     {
+      "start": "6:19",
+      "title": "AIによる回路設計とNVIDIAの総合的優位性",
+      "points": [
+       "最新AIによる半導体回路設計の自動化はNVIDIAにとって一部逆風となり得る。",
+       "GPU間の接続規格や周辺技術を含めた総合力と生産量確保の面で、NVIDIAの優位性は簡単に崩れない。",
+       "研究者層におけるNVIDIA製チップへの依存度と需要は引き続き非常に高い。"
+      ]
+     },
+     {
+      "start": "7:48",
+      "title": "米国による対中半導体規制とその長期的な影響",
+      "points": [
+       "米国がNVIDIA製高性能チップの対中輸出を規制・制限している。",
+       "中国の最新AI論文（Moonshot, GLM, DeepSeekなど）では自国産チップによる学習実績が記載され始めている。",
+       "規制の強化は中国に国産チップ開発を強いる結果となり、数年単位で中国の半導体自立を促すリスクがある。"
+      ]
+     },
+     {
+      "start": "14:52",
+      "title": "OpenAI vs Anthropicと「AIアライメント」の重要性",
+      "points": [
+       "OpenAIとAnthropicの根本的な技術原理（スケーリング法則）に大きな差はない。",
+       "Anthropicは創業時からAIアライメント（安全性の調整・管理）を極めて重視している。",
+       "OpenAIはアライメント組織の改編などにより、学習中のモデル暴走や事前テスト段階での課題が生じやすくなっている。"
+      ]
+     },
+     {
+      "start": "19:05",
+      "title": "AI業界の勢力図とマネタイズの課題",
+      "points": [
+       "Googleは優位性を保ち、Metaも生活密着型AIデバイス（Ray-Ban Meta等）の成功で頭角を現している。",
+       "AIモデル提供単体はインフラコストが高く価格競争に陥りやすいため「航空業界」のように収益化が難しい。",
+       "Anthropicは創薬や生物学研究の自動化といった確実な実業分野への応用で独自のマネタイズを進めている。"
+      ]
+     },
+     {
+      "start": "29:25",
+      "title": "AI時代に価値が残る仕事の条件",
+      "points": [
+       "「無人島で役に立たない仕事（スポーツ選手、棋士、作家など）」はAI時代にも人間の価値として残りやすい。",
+       "実用性や生産性、生命維持に直結する作業はAIや機械による自動化が進みやすい。",
+       "人間の認知構造やコミュニティ、信頼関係に依存する分野は代替されにくい。"
+      ]
+     },
+     {
+      "start": "31:47",
+      "title": "1月以降のハイテク・半導体マーケット見通し",
+      "points": [
+       "1月〜2月は米議会の新議員就任、トランプ氏への追及、関税懸念などハイテク銘柄に複数の逆風が重なる。",
+       "業績モメンタムや長期的需要自体は不変であるため、市場の調整局面は押し目買いの機会になり得る。",
+       "牽引役となる特定銘柄・業界の見極めが今後の高値更新に向けた鍵となる。"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "今井翔太",
+      "claims": [
+       "ジェンセン・フアンCEOはNVIDIA社内において技術者を引き留めるカリスマ的かつ絶対的な存在である。",
+       "AI技術の原理自体に企業間の秘伝のタレ的な差はなく、安全性を制御するアライメント技術の差が露呈している。",
+       "AIモデルの単純な提供はインフラコストで利益率が下がるため、Metaのスマートグラスのようなユーザー離脱を防ぐサービス化や、Anthropicのような創薬自動化への特化が重要である。",
+       "生産性ではなく人間同士の価値観や信頼に依存する仕事（スポーツ、棋士など）はAI時代でも価値を失わない。"
+      ],
+      "role": "東京大学 助教 / AI研究者"
+     },
+     {
+      "name": "大川智宏",
+      "claims": [
+       "1月〜2月は米国の新議会スタートや政治的追及、関税問題によりハイテク・半導体株に逆風が吹く懸念がある。",
+       "米国の対中半導体規制は短期的には制裁となるが、長期的には中国の国産チップ開発と自立を後押ししてしまう失敗になりかねない。",
+       "半導体やAIの長期的需要と業績モメンタムは崩れておらず、短期的な調整は絶好の買い場となる可能性が高い。"
+      ],
+      "role": "智剣-Oskarグループ CEO 兼 主席ストラテジスト"
+     }
+    ],
+    "keywords": [
+     "NVIDIA",
+     "ジェンセン・フアン",
+     "OpenAI",
+     "Anthropic",
+     "AIアライメント",
+     "中国半導体",
+     "対中規制",
+     "GPU",
+     "マネタイズ",
+     "ハイテク株"
+    ],
+    "data_points": [
+     "11月：Anthropic上場や経営陣を巡る動向が話題となった時期",
+     "1月3日：米国中間選挙で当選した新しい民主党議員らが就任する日",
+     "1月25日：トランプ新新関税等の発表・運用に関わる節目として言及された日付",
+     "10月6日：日経平均株価の高値の日として言及",
+     "Moonshot, GLM, DeepSeek：中国のAIモデル・論文の固有名詞",
+     "Ray-Ban Meta：Meta社が展開するスマートグラス（ウェアラブルAI機器）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 69822,
+    "output_tokens": 1779,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-07T13:00:47Z"
+  },
+  {
+   "video_id": "_x7plIWINLc",
+   "title": "【移民問題】日本人らしい「態度」とは？《浜崎洋介×ニック×タントリス》",
+   "published": "2026-12-07T12:00:00+00:00",
+   "url": "https://www.youtube.com/shorts/_x7plIWINLc",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n\n\n#アメリカ社会の分断 #トランプ政権 #アメリカ中間選挙 #中間層崩壊 #楽待\n#Shorts\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-07T13:00:47Z"
+  },
   {
    "video_id": "DhUeOruQWbk",
    "title": "【株価はFRBの\"ハト派転換\"次第】エコノミスト末廣徹／政治不安と利上げが招く調整局面／米雇用統計が示す“停滞感”／米金利5%は「買い」の水準か／日銀 利上げ“伝達”の思惑【The Priority】",
@@ -496,7 +642,7 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 1,
+   "attempts": 2,
    "added_at": "2026-12-07T11:00:45Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
