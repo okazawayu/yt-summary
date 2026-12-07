@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:00:43Z",
+ "updated_at": "2026-12-07T16:00:43Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -32,8 +32,9 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 0,
-   "added_at": "2026-12-07T15:00:43Z"
+   "attempts": 1,
+   "added_at": "2026-12-07T15:00:43Z",
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "v_KAxxmkNGg",
