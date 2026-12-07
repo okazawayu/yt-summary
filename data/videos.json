@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:00:43Z",
+ "updated_at": "2026-12-07T09:00:42Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,30 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "UayCLdYgwhA",
+   "title": "【ReHacQ vs 修繕積立金問題】2037年タワマン廃墟化！？買った後の落とし穴とは？【榊淳司vs須黒清華】",
+   "published": "2026-12-07T09:00:09+00:00",
+   "url": "https://www.youtube.com/watch?v=UayCLdYgwhA",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n今回は、不動産ジャーナリストの榊淳司さんにお越しいただき、\nタワマンの現状、修繕積立金の落とし穴や闇についてお話をお伺いしました。\n\n出演者：榊淳司（不動産ジャーナリスト/榊マンション市場研究所主宰）\n　　　　須黒清華 \n\n▼おすすめ動画▼\n【ReHacQ vs 外国人不動産問題】民泊・転売ヤー・中華マン…今マンションで何が？日本の土地は誰のもの！？【牧野知弘vs川崎希】\nhttps://www.youtube.com/watch?v=bMh5gTDfhv0&t=501s\n\n【ReHacQ vs 住宅ローンのプロ】住宅購入の注意点！絶対やってはいけない返済方法とは？【富永順三vs須黒清華】\nhttps://www.youtube.com/watch?v=igAVFeAd_jA&t=222s\n\n【高橋弘樹vs不動産Gメン滝島】不動産市場の今を徹底解説！掘り出し物件の見つけ方とは？…タワマンは危険!? 地震リスクと不動産市場の真実【ReHacQ】\nhttps://www.youtube.com/watch?v=4CDFP_6HOUI&t=1s\n\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\n https://x.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#不動産   #タワマン  #修繕積立金 #大規模修繕   #廃墟化  #老朽化  #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-07T09:00:42Z"
+  },
+  {
+   "video_id": "25yoen7smqc",
+   "title": "品揃えはわずか155冊 巨大チェーンの真逆をいく「超・特化型」のリアル書店 #tbs #crossdig #篠原梨菜",
+   "published": "2026-12-07T08:40:08+00:00",
+   "url": "https://www.youtube.com/shorts/25yoen7smqc",
+   "description": "品揃えはわずか155冊 巨大チェーンの真逆をいく「超・特化型」のリアル書店 #tbs #crossdig #篠原梨菜",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-07T09:00:42Z"
+  },
   {
    "video_id": "ONEakLyPfpE",
    "title": "【「戸建賃貸」という選択肢】月40万円では都内新築マンションがもう買えない？／住まい選びの新常識「Kolet（コレット）」／駐車場付き／ペット可／スマートホーム",
