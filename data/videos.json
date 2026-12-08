@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T17:00:45Z",
+ "updated_at": "2026-12-08T18:00:50Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -977,9 +977,9 @@
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-08T12:00:53Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
   },
   {
    "video_id": "id0u5MmuTIE",
