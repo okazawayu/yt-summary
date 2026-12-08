@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T08:00:46Z",
+ "updated_at": "2026-12-08T09:00:44Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,18 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "6TKpc9R2rkU",
+   "title": "AIで作った「長文クレーム」が殺到 #篠原梨菜 #tbs #crossdig",
+   "published": "2026-12-08T08:40:24+00:00",
+   "url": "https://www.youtube.com/shorts/6TKpc9R2rkU",
+   "description": "AIで作った「長文クレーム」が殺到 #篠原梨菜 #tbs #crossdig",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-08T09:00:44Z"
+  },
   {
    "video_id": "SMQdaT2RQ2o",
    "title": "【AIで生産性は上がったのに利益は変わらない】AI格差の正体とは／データ基盤×AIエージェントで強いチームをつくる方法／kintoneのプロセスAIエージェント",
