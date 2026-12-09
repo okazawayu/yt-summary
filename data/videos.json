@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T14:00:49Z",
+ "updated_at": "2026-12-09T15:00:47Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -613,7 +613,7 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 2,
+   "attempts": 3,
    "added_at": "2026-12-09T12:00:47Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
@@ -2161,6 +2161,19 @@
    "status": "skipped_short",
    "attempts": 0,
    "added_at": "2026-12-08T09:00:44Z"
+  },
+  {
+   "video_id": "GTwjr_erQEQ",
+   "title": "【高橋弘樹vs国民民主党】玉木代表の次を担うのは誰だ！永田町に次のスターは生まれるのか？若手議員が飛躍するために必要なこと【ReHacQvs伊藤孝恵】",
+   "published": "2026-12-08T06:33:41+00:00",
+   "url": "https://www.youtube.com/watch?v=GTwjr_erQEQ",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n【なぜ政治家やってるんですか？】\n今回は、国民民主党・参議院議員の伊藤孝恵さんにお越しいただきました。\n政治家を志したきっかけや、障がいのある子どもたちを取り巻く福祉の課題、内密出産の法整備、さらに永田町の本音と建前や政治の裏側など、日本社会が抱える問題について幅広く語っていただきました。\n\n出演者：伊藤孝恵（国民民主党 参院国会対策委員長　参議院議員）\n　　　　高橋弘樹\n\nReHacQのメールアドレスはこちら\ninfo@to-na-ri.jp\n\n▼おすすめ動画▼\n【高橋弘樹vs日本共産党】日本は戦争を避けられるのか？ 政策委員長に聞く...平和外交とは？【ReHacQvs山添拓】\nhttps://youtu.be/ju4veWuv5FM?si=CoyVh7HcFlnh4RvK\n\n【須賀川拓vsカルロス・ゴーン】直撃再び！逮捕の知られざる舞台裏…「もうやめよう」取材中になぜ苛立った？日産の今「未来も希望もない」【ReHacQ】\nhttps://youtu.be/mymGZDaRxD4?si=2KptB9qyO1q7bRys\n\n【メディア初！貴重映像】元死刑囚 袴田巌…無罪判決当日の様子！姉・ひで子の闘いは終わらない…なぜ？冤罪なくすには？【ReHacQ高橋弘樹vs冤罪】\nhttps://youtu.be/HPlEbSlnuvU?si=tYCfrcwoFfKO0vaV\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://x.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n#国民民主党 #伊藤孝恵 #政治 #日本政治 #参議院 #永田町 #政治家 #障がい児福祉 #ヤングケアラー #内密出産 #赤ちゃんポスト #子育て支援 #少子化問題 #女性議員 #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-09T15:00:47Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
   },
   {
    "video_id": "SMQdaT2RQ2o",
