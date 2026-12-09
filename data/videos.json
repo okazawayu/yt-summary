@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T08:00:44Z",
+ "updated_at": "2026-12-09T09:00:50Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,18 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "aOucCOsV6Og",
+   "title": "トランプ政権を批判！ノーベル平和賞の女性とは？ #nobelpeaceprize #crossdig #tbs",
+   "published": "2026-12-09T08:40:31+00:00",
+   "url": "https://www.youtube.com/shorts/aOucCOsV6Og",
+   "description": "トランプ政権を批判！ノーベル平和賞の女性とは？ #nobelpeaceprize #crossdig #tbs",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-09T09:00:50Z"
+  },
   {
    "video_id": "m0OAxzYh3Go",
    "title": "【SMBCグループを支える巨大テック集団】日本総研はシンクタンクだけじゃない／売上の9割はITソリューション／1兆円巨額IT投資の理由／Olive開発の裏側",
@@ -154,9 +166,9 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-09T07:00:43Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
   },
   {
    "video_id": "D1jwvQ30tH4",
