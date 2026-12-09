@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T02:00:41Z",
+ "updated_at": "2026-12-09T03:00:47Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -1109,9 +1109,9 @@
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 1,
+   "attempts": 2,
    "added_at": "2026-12-08T12:00:53Z",
-   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "id0u5MmuTIE",
