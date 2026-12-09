@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T12:00:47Z",
+ "updated_at": "2026-12-09T13:00:43Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,18 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "RJhg9CKPno4",
+   "title": "【移民政策】アメリカ社会崩壊へ？《浜崎洋介》",
+   "published": "2026-12-09T12:00:31+00:00",
+   "url": "https://www.youtube.com/shorts/RJhg9CKPno4",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n\n\n#アメリカ社会の分断 #トランプ政権 #アメリカ中間選挙 #中間層崩壊 #楽待\n#Shorts\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-09T13:00:43Z"
+  },
   {
    "video_id": "C4S08pSK_rQ",
    "title": "【国策に売りなし?成長戦略17分野】杉村太蔵が暴く官民370兆円超の投資先/本命はフィジカルAI？/食料・エネルギーは日本の生命線【セクター超分析】",
@@ -601,9 +613,9 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-09T12:00:47Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "m0OAxzYh3Go",
