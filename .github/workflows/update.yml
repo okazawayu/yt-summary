@@ -2,7 +2,12 @@ name: update-summaries
 
 on:
   # 定期起動は外部（cron-job.org）から workflow_dispatch で毎時行う。GitHub の schedule は間引かれて不安定なため使わない
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "実行間隔に関係なく今すぐ要約する（手動実行用）"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["web/**", "channels.json", "scripts/**", ".github/workflows/**"]
@@ -20,18 +25,40 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 55
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
     steps:
-      - uses: actions/checkout@v4
+      # cron-job.org は毎時起動する。Gemini 無料枠（20回/日）を無駄に消費しないよう、
+      # 日本時間で RUN_EVERY_HOURS（既定3）の倍数の時刻だけ要約する。手動実行で force を選ぶと常に実行する
+      - name: Schedule gate
+        id: gate
+        env:
+          EVERY: ${{ vars.RUN_EVERY_HOURS }}
+          FORCE: ${{ inputs.force }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          every="${EVERY:-3}"
+          hour=$((10#$(TZ=Asia/Tokyo date +%H)))
+          if [ "$EVENT" = "push" ] || [ "$FORCE" = "true" ] || [ $((hour % every)) -eq 0 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "実行します（JST ${hour}時、間隔 ${every}時間）"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "スキップします（JST ${hour}時、間隔 ${every}時間）"
+          fi
 
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-python@v7
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Unit tests
+        if: steps.gate.outputs.run == 'true'
         run: python -m unittest scripts/test_update.py
 
       - name: Fetch and summarize
-        if: github.event_name != 'push'
+        if: steps.gate.outputs.run == 'true' && github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -43,7 +70,7 @@ jobs:
         run: python scripts/update.py
 
       - name: Commit data
-        if: github.event_name != 'push'
+        if: steps.gate.outputs.run == 'true' && github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -62,6 +89,7 @@ jobs:
           exit 1
 
       - name: Build site
+        if: steps.gate.outputs.run == 'true'
         run: |
           # 待機中に別の実行が要約データをコミットしている場合があるので、最新の data/ を取り直す
           git fetch --depth=1 origin main && git checkout origin/main -- data/ || true
@@ -69,16 +97,18 @@ jobs:
           cp -r web/* _site/
           cp data/videos.json _site/data/ 2>/dev/null || echo '{"videos":[],"channels":[]}' > _site/data/videos.json
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           path: _site
 
   deploy:
     needs: update
+    if: needs.update.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

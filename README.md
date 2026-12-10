@@ -52,7 +52,7 @@ GitHub Actions（毎時）
 |---|---|
 | チャンネルを追加・削除する | `channels.json`（`key`・`name`・`handle` を追加。`web/style.css` の `--c-<key>` で色を指定） |
 | 要約の書き方を変える | `scripts/update.py` の `PROMPT` と `SUMMARY_SCHEMA` |
-| チェック頻度を変える | `.github/workflows/update.yml` の `cron` |
+| チェック頻度を変える | Variables `RUN_EVERY_HOURS`（既定 3） |
 | 1 回あたりの要約本数（既定 8） | Variables `MAX_PER_RUN` |
 
 ## 既読・お気に入りの端末間同期
@@ -69,6 +69,10 @@ GitHub Actions（毎時）
 ## 定期実行
 
 GitHub の schedule は間引かれて不安定なため使わない。cron-job.org から毎時 `workflow_dispatch` を呼んで起動する。
+
+- 要約するのは日本時間で 3 時間ごと（0・3・6・9・12・15・18・21 時）の起動だけ。それ以外の起動は数秒で終了する（Gemini 無料枠の節約）。
+- 間隔は Variables の `RUN_EVERY_HOURS` で変更できる（例：`6`）。
+- 手動で今すぐ要約したいときは、Run workflow で「実行間隔に関係なく今すぐ要約する」にチェックを入れる。
 
 ## プッシュ通知（任意）
 
