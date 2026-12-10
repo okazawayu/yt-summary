@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T02:00:40Z",
+ "updated_at": "2026-12-10T03:00:42Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -1330,16 +1330,16 @@
   },
   {
    "video_id": "fWPlKHcMsK4",
-   "title": "【10日(木)12:00〜生配信】FRB利上げで米国株・円相場はどうなる？",
+   "title": "【10日(木)12:00〜生配信】FRB利上げで米国株・円相場はどう動く？",
    "published": "2026-12-09T02:06:39+00:00",
    "url": "https://www.youtube.com/watch?v=fWPlKHcMsK4",
    "description": "10日(木)12:00~の生配信では、FRB利上げし米国株・円相場は今後どうなるのか、丸紅経済研究所の阿部賢介氏、ABC経済研究所の熊野英生氏に伺います。\n\n通知をONにしてお待ちください🔔\n\n＜ゲスト＞\n阿部賢介｜丸紅経済研究所・上席主任研究員\n専門は米国政治経済、アジアを中心とする米国外交。丸紅入社後、金属部門を経て2016年に丸紅経済研究所。16から17年米国・戦略国際問題研究所（CSIS）出向。21年から現職。合計６年間ワシントンに赴任した経験を持つ。\n\n熊野英生｜ABC経済研究所 代表エコノミスト\n1967年山口県生まれ。1990年、横浜国立大学経済学部卒業 日本銀行へ。調査統計局、情報サービス局を経て、2000年 第一生命経済研究所に入社。11年より同研究所首席エコノミスト。専門は金融・財政等。26年7月に独立。\n\nサムネイル\n写真：iStock",
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 2,
+   "attempts": 3,
    "added_at": "2026-12-09T11:00:45Z",
-   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "KVAo0_XpxmQ",
