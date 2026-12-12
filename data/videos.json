@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T03:00:42Z",
+ "updated_at": "2026-12-12T06:00:50Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -31,10 +31,100 @@
    "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nこの番組は、「スナック壇蜜」。\nゲストの皆さまがずっと気になっていたことや、最近の悩みについて、\n掘り下げたり、寄り添ったりする番組です。\n\n出演者：\n吉本ばなな（作家）\n壇蜜（タレント）\n\n▼関連動画▼\nこの動画の前編はこちら\n【吉本ばななvs壇蜜】家族の圧力が重い！？実家脱出で気づいた距離感…“過干渉”に悩んだ日々とは？【ReHacQ】\nhttps://youtu.be/4K412kC09KM\n\n▼おすすめ動画▼\n【ひろゆきvs親の看取り】子供の責任はどこまで？自分を守る…親との別れ方とは？【ReHacQ】\nhttps://youtu.be/2KpUZaAqmyU\n\n【清水宏保vs田中渓】緊張は消さなくて良い？世界一が実践！金メダリストの本番力とは？【ReHacQ】\nhttps://youtu.be/3K9LsvR2UVI\n\n【動画戦略vs企業PR】商品は売り込まない！？老舗書店「有隣堂」…企業動画の勝ち筋とは？【有隣堂＆ReHacQ】\nhttps://youtu.be/vs8fCPkdYcM\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#家族 #note  #依存  # #ReHacQ #リハック #ねずみ #ネコ",
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
-   "status": "pending",
+   "status": "done",
    "attempts": 1,
    "added_at": "2026-12-12T03:00:42Z",
-   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+   "summary": {
+    "tldr": [
+     "吉本ばななが母と姉の過干渉・共依存関係の実情を告白する。",
+     "姉の治療費捻出のために書いたnoteで炎上した経緯を明かす。",
+     "他者に支配されず自分の機嫌や空間を保つ生き方を語り合う。"
+    ],
+    "conclusion": "家族関係や過干渉で苦しむ場合、相手が目の前にいないときはその人のことを考えず、自分のための時間や空間を意識して死守することが重要です。また、現代の過度な依存や無関心に流されず、家族の外に居場所を持ち、他者と緩やかに助け合える関係を築くことが大切であると語られています。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "母と姉の異常な関係と過干渉の実態",
+      "points": [
+       "ばなな自身が生まれる前の7年間、母と姉が密接に暮らしていた原風景への憧憬と執着があったと振り返る",
+       "相手を言いくるめたり感情的に追い詰めたりする母の強烈なコミュニケーション技術について語る",
+       "母の要求を甘んじて受け入れ、自分を追い詰めてしまっていた姉の優しさと過干渉の構造を回顧する"
+      ]
+     },
+     {
+      "start": "14:20",
+      "title": "姉の治療費支援と「note」執筆の背景",
+      "points": [
+       "猫のために重病でも入院を拒否する姉の緊急通院費や環境改善費を工面する必要が生じた",
+       "書籍の印税では即時の資金化が間に合わないため、直接課金できる「note」を活用した",
+       "記事公開により家族の内情が公となり、大反響とともにネット上で大炎上した体験を語る"
+      ]
+     },
+     {
+      "start": "23:47",
+      "title": "現代における親子の共依存と孤立の問題",
+      "points": [
+       "子どもが話す前に親が全て先回りして代弁してしまう現代の親子共依存の傾向を指摘する",
+       "他者と完全に無関心になるのではなく、適度なギブアンドテイクの依存関係は健全であると語る",
+       "家族の外にスーパーの店員との会話など、自分を認識してくれる居場所を複数持つ重要性を論じる"
+      ]
+     },
+     {
+      "start": "32:47",
+      "title": "これからの人生観と姉との関係のその後",
+      "points": [
+       "夏に海で泳ぐことを生きがいとし、先の心配をしすぎず今を生きる価値観を語る",
+       "超音波機器によるネズミ駆除の成功や検査を経て、姉の健康状態と精神的自立が改善したことを報告する",
+       "家族に支配されている人は、相手が目の前にいない時間に相手のことを考えない訓練が必要だと説く"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "吉本ばなな",
+      "claims": [
+       "親の役目は子どもの良いところや素質を伸ばすことであり、自分の寂しさから強制的にコントロールすべきではない",
+       "姉の治療費のためにnoteで家族のことを書いたが、炎上しても目的のお金が集まり姉の命と自立につながったので後悔はない",
+       "家族の支配から逃れるには、相手が目の前にいない時間は相手のことを考えず、5分でも10分でも自分の時間を死守することが突破口になる"
+      ],
+      "role": "作家"
+     },
+     {
+      "name": "壇蜜",
+      "claims": [
+       "現代は親の意見や力が強まり、子どもの依頼心が強くなっている傾向がある",
+       "共依存に操られないためには、家庭の外に少しでも自分が自分として認識される居場所を作ることが大切である",
+       "他人に優しくされても最終的には「自分の機嫌は自分でとる」という姿勢が重要である"
+      ],
+      "role": "タレント・番組MC"
+     }
+    ],
+    "keywords": [
+     "吉本ばなな",
+     "壇蜜",
+     "過干渉",
+     "共依存",
+     "note",
+     "治療費",
+     "自立",
+     "クラウディクラウドファンディング"
+    ],
+    "data_points": [
+     "吉本ばななが生まれる前の母と姉の蜜月期間：7年間",
+     "noteで当初想定していた最高集金額：200万円程度",
+     "吉本ばななの現在の年齢：60歳過ぎ（発言時は60歳・62歳言及）",
+     "水泳を続けられる想定年齢：75歳〜80歳頃まで",
+     "吉本ばななの著書：『プレゼント』（幻冬舎）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_tokens": 101061,
+    "output_tokens": 1169,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-12T06:00:50Z"
   },
   {
    "video_id": "Xl4IufXPrZ0",
@@ -4236,9 +4326,9 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-11T09:00:46Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
   },
   {
    "video_id": "m0OAxzYh3Go",
@@ -16203,7 +16293,7 @@
    "channel_key": "rakumachi",
    "channel_name": "楽待",
    "status": "pending",
-   "attempts": 1,
+   "attempts": 2,
    "added_at": "2026-12-12T03:00:42Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
