@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:00:29Z",
+ "updated_at": "2026-12-16T06:00:30Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -1603,9 +1603,9 @@
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-16T03:00:29Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "iDDVE1qOXKw",
