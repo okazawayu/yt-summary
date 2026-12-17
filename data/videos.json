@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T00:00:30Z",
+ "updated_at": "2026-12-17T03:00:53Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "HvTKMQ9Z2ZI",
+   "title": "【高橋弘樹vs武藤千春】「やりたいこと全部やる」E-girls辞め見つけた幸福論...長野・小諸のリアルな生活...ReHacQ長野支局長就任？",
+   "published": "2026-12-17T02:30:07+00:00",
+   "url": "https://www.youtube.com/watch?v=HvTKMQ9Z2ZI",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n元E-girlsで長野に移住し農家やワインづくり\nラジオパーソナリティなど、様々な活動をされる武藤千春さんに\nやりたいことを実現するには？\n事務所の退所をバネにした話\n移住した長野・小諸でのリアルな生活や活動など\nお話を伺いました。\n\n出演者：武藤千春\n　　　　高橋弘樹\n\n『いつかを今に変える本　やりたいことは、全部やる。』\nhttps://amzn.asia/d/082RCecd\n\n▼おすすめ動画▼\n【東出昌大vs熊害】なぜ熊被害が多発!? 有害鳥獣駆除のリアル…捕獲対象から捕殺対象に変わるタイミングとは？【ReHacQvs石名坂豪】\nhttps://youtu.be/dY0GW-N__mY\n\n【東出昌大vs南海トラフ】完全解説！迫る巨大地震・津波・首都直下...起きたらどうする？ライフラインは1週間停止？安全な場所とは...【ReHacQvs平田直】\nhttps://youtu.be/CKPxKpVeNGs\n\n【ダイエットvs食事】血糖値急上昇の危険…甘い物でもヤバさが違う？食の常識を疑え！【ReHacQ＆井上咲楽】\nhttps://youtu.be/lR5t1CjLMD8\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#E-girls #長野 #小諸 #農業 #武藤千春 #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 1,
+   "added_at": "2026-12-17T03:00:53Z",
+   "last_error": "HTTP 403: {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}"
+  },
   {
    "video_id": "eCyVgO2GjRI",
    "title": "【日本のエネルギー政策】50年前からの失敗史／中国メーカー独占の理由／メガソーラーの限界と飽和／世界シェア1位からの転落／次世代技術の現在地／オイルショックと震災の教訓",
@@ -1390,9 +1403,9 @@
    "channel_key": "pivot",
    "channel_name": "PIVOT",
    "status": "pending",
-   "attempts": 0,
+   "attempts": 1,
    "added_at": "2026-12-16T09:00:30Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
   {
    "video_id": "350kVflPOu8",
