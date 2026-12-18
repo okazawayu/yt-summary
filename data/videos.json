@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:00:37Z",
+ "updated_at": "2026-12-18T18:00:34Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "XEwWYBF3FTA",
+   "title": "【コムドットやまとvs河野玄斗vsベテランち】「あつまれ！中学受験の森」小学生の受験戦争...仰天！スパルタ中受塾とは？【ReHacQvs高田ふーみんvsえびじゃ森山】",
+   "published": "2026-12-18T14:50:23+00:00",
+   "url": "https://www.youtube.com/watch?v=XEwWYBF3FTA",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n『Real学歴厨club』\n様々な大学の「真の大学生活」を探ると共に、「知られざる魅力」を知り、真に充実した「大学生活」や「学ぶ楽しさ」を得る番組\n\nコムドット・やまとさん、wakatte.TV・高田ふーみんさん、雷獣・ベテランちさんによるレギュラー番組『Real学歴厨club』。今回は、「あつまれ！中学受験の森」ということで、聖光学院中学卒・河野玄斗さんと武蔵中学卒・えびじゃの森山さんにお越しいただき、中学受験のリアルな実態について語り合いました。\n\n出演者：河野玄斗（株式会社Stardy）\n　　　　森山（えびじゃ / EvisJxp）\n　　　　やまと（コムドット）\n　　　　高田ふーみん（wakatte.TV）\n　　　　ベテランち（雷獣）\n\n▼おすすめ動画▼\n【コムドットやまとvs学歴】番組再開！騒動後の初収録...本音で全部語ります【ReHacQvsベテランちvs高田ふーみん】\nhttps://youtu.be/JfFQidFz0Lg\n\n【コムドットやまとvsスーツ】横浜国立大学SP！なぜ第一志望に？早慶との違い…知られざる魅力とは？【ReHacQvsベテランちvs高田ふーみん】\nhttps://youtu.be/mjnLfFesPJE\n\n【コムドットやまとvs学歴】新企画「Real学歴厨club」！理系より文系で早慶の方が年収が高い？偏差値は意味がない？【ReHacQvsベテランちvs高田ふーみん】\nhttps://youtu.be/i9_TXSjycjY\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#中学受験 #河野玄斗 #灘 #聖光学院 #武蔵中 #学歴 #わかってTV #ベテふみやま #コムドット #ベテランち #偏差値 #大学受験 #東大 #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-18T18:00:34Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
+  },
   {
    "video_id": "zLyBJzpfxVw",
    "title": "【安保3文書 閣議決定】防衛費66兆円で日本は守れるか／元海将「財務省にやられた」／80兆円から\"圧縮\"の舞台裏／原潜検討に元潜水艦長が本音《元海将・伊藤俊幸×元陸将・山下裕貴×峯村健司》",
@@ -1049,7 +1062,7 @@
    "channel_key": "tbs_bloomberg",
    "channel_name": "TBS CROSS DIG",
    "status": "pending",
-   "attempts": 2,
+   "attempts": 3,
    "added_at": "2026-12-18T12:00:32Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
