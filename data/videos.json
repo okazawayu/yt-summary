@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:00:34Z",
+ "updated_at": "2026-12-18T21:00:32Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -1062,7 +1062,7 @@
    "channel_key": "tbs_bloomberg",
    "channel_name": "TBS CROSS DIG",
    "status": "pending",
-   "attempts": 3,
+   "attempts": 4,
    "added_at": "2026-12-18T12:00:32Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
