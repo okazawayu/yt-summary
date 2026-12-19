@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:00:40Z",
+ "updated_at": "2026-12-19T15:00:34Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,19 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "ii9KZBBBlTE",
+   "title": "【高橋弘樹vsひろゆき】聞きたいニュース！視聴者の質問に答えるニュース番組【ReHacQ生配信】",
+   "published": "2026-12-19T12:08:41+00:00",
+   "url": "https://www.youtube.com/watch?v=ii9KZBBBlTE",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n今回は、ひろゆきさんにお越しいただき、\n視聴者の皆様の質問に答える生配信を行いたいと思います。\n\n出演者：ひろゆき\n　　　　高橋弘樹\n\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#ひろゆき #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 1,
+   "added_at": "2026-12-19T15:00:34Z",
+   "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
+  },
   {
    "video_id": "WxVpWc8EjxQ",
    "title": "【テーブス海×山本麻衣×辻直人×東藤なな子】オンザコートフリーの実態／控え選手の葛藤と成長のジレンマ／Bプレミア開幕の舞台裏／現役トップ4人が語る勝利の法則【PIVOT BASKETBALL】",
@@ -2440,10 +2453,131 @@
    "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nビジネスパーソンにとって役にたつ教養を楽しく学んでいく番組\n「ReHacQリベラルアーツ」\n今回は早稲田大学 政治経済学術院 教授の有村俊秀さんにお越しいただき、\n炭素税と排出量取引、東京の環境政策、\n世界の脱炭素政策と日本の戦略について語っていただきました！\n\n出演者：有村俊秀（早稲田大学 政治経済学術院 教授）\n　　　　高橋弘樹\n\n▼おすすめ動画▼\n【高橋弘樹vs経済評論家】持ち家と賃貸どちらが得？勝間流お金の増やし方とは？【ReHacQvs勝間和代】\nhttps://youtu.be/q70IH6ZmsAI\n\n【呉座勇一vs高橋弘樹】武士道は嘘だった？メンツが最優先、武士の起源とは？【ReHacQ】\nhttps://youtu.be/xkmlX5kigSU\n\n【野村泰紀vs宇宙の終わり】衝撃！物理学者が予測する宇宙の最後とは？【ReHacQ高橋弘樹】\nhttps://youtu.be/-11_WOIBy0A\n\n\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#co2  #中国 #環境  #カーボンニュートラル #脱炭素 #ReHacQ #リハック",
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
    "added_at": "2026-12-19T09:00:30Z",
-   "last_error": "配信前または配信中のため、終了後に要約します"
+   "summary": {
+    "tldr": [
+     "環境経済学は炭素税や排出量取引など市場メカニズムを用いて環境問題を解決する学問である。",
+     "日本のGX政策では20兆円の移行債を活用し、企業の脱炭素イノベーションと排出量取引を推進する。",
+     "省エネ行動には金銭的インセンティブや社会的規範（ピアプレッシャー）が有効でありビジネス機会も広がる。"
+    ],
+    "conclusion": "環境問題の解決には単なる規制だけでなく、市場メカニズムを活用したカーボンプライシングや適切なインセンティブ設計が不可欠です。日本はGX政策やJ-クレジット、JCMなどを通じて企業の脱炭素投資とイノベーションを促進し、国際的なルールメイキングやアジアでのリーダーシップを発揮することが求められています。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "有村俊秀教授の経歴と早稲田大学の現状",
+      "points": [
+       "上智大学やミネソタ大学等を経て早稲田大学政治経済学術院教授に着任",
+       "早稲田大学政治経済学部はグローバル化が進み英語授業では留学生が多数を占める"
+      ]
+     },
+     {
+      "start": "2:08",
+      "title": "環境経済学とは何か",
+      "points": [
+       "経済学のインセンティブや市場メカニズムを使って環境問題を解決する学問",
+       "外部不経済である環境汚染に価格をつけて市場内部に取り込む（内部化）手法を講義",
+       "コーズの定理や日本の公害裁判の歴史なども扱う"
+      ]
+     },
+     {
+      "start": "5:08",
+      "title": "カーボンプライシングと排出量取引",
+      "points": [
+       "二酸化炭素（CO2）に価格をつけるカーボンプライシングの仕組み",
+       "炭素税は石油や化石燃料の輸入時・採掘時に課税するのが一般的",
+       "東京都や埼玉県では大規模オフィスビルや工場を対象とした排出量取引が成功"
+      ]
+     },
+     {
+      "start": "10:00",
+      "title": "日本のGX政策とGX-ETS",
+      "points": [
+       "2050年カーボンニュートラルに向けたグリーン・トランスフォーメーション（GX）",
+       "150兆円の官民投資のうち20兆円をGX経済移行債で政府が支援し研究開発を促進",
+       "2026年4月から年間10万トン以上のCO2を排出する大企業等を対象にGX-ETSが本格化"
+      ]
+     },
+     {
+      "start": "15:00",
+      "title": "カーボンクレジットとJ-クレジットの可能性",
+      "points": [
+       "省エネ・森林保全や水田の中干し期間変更（メタン削減）によるクレジット創出",
+       "東証にJ-クレジット等の取引市場が開設され、CO2算定やコンサルビジネスが拡大",
+       "イベントやコンサートでのカーボンオフセットなど自主的利用の広がり"
+      ]
+     },
+     {
+      "start": "20:00",
+      "title": "人が省エネ行動を起こす理由（行動経済学的アプローチ）",
+      "points": [
+       "周囲の人の行動（ピアプレッシャー・社会的規範）がエアコン設定温度等の省エネ行動に影響",
+       "ホテルでの節水・節電量に応じたNGO寄付実験で約10%のエネルギー削減効果を確認",
+       "企業や個人が動くための金銭的・心理的インセンティブ設計の重要性"
+      ]
+     },
+     {
+      "start": "24:00",
+      "title": "世界の脱炭素政策と日本の国際戦略",
+      "points": [
+       "EUの国境炭素調整措置（CBAM）等の導入により東南アジア等でも炭素価格の導入が進展",
+       "米国ではトランプ政権下でもカリフォルニア州やテキサス州など州単位や民間での再エネ投資が拡大",
+       "中国は国際会議で『カーボン・デモクラシー』を展開し存在感を誇示",
+       "日本発の二国間クレジット制度（JCM）を活用した国際協力の推進が重要"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "有村俊秀",
+      "claims": [
+       "環境問題解決には市場のインセンティブや価格メカニズム（内部化）を活用することが最も効率的である",
+       "日本のGX政策やGX-ETSは企業の脱炭素技術開発と投資を促進する重要な仕組みである",
+       "個人の省エネ行動には金銭的メリットだけでなくピアプレッシャーや社会的規範も大きく影響する",
+       "日本は自国発の二国間クレジット制度（JCM）等を活用し東南アジアでの脱炭素ネットワークを強めるべきだ"
+      ],
+      "role": "早稲田大学政治経済学術院 教授（環境経済学者）"
+     },
+     {
+      "name": "高橋弘樹",
+      "claims": [
+       "環境保護活動は単なる善意ではなく金銭的・ビジネス的な利益が伴わなければ本質的に広がらない",
+       "飲食店や店舗の室温設定など客目線の改善を行うことで売上増加とCO2削減の両立が可能である"
+      ],
+      "role": "MC（ReHacQプロデューサー）"
+     }
+    ],
+    "keywords": [
+     "環境経済学",
+     "カーボンプライシング",
+     "炭素税",
+     "排出量取引",
+     "GX",
+     "GX-ETS",
+     "J-クレジット",
+     "カーボンニュートラル",
+     "ピアプレッシャー",
+     "JCM"
+    ],
+    "data_points": [
+     "2050年：カーボンニュートラル達成目標年",
+     "150兆円：カーボンニュートラル達成に必要な官民投資試算額",
+     "20兆円：政府が発行するGX経済移行債の規模",
+     "2023年5月：GX推進法が成立",
+     "2026年4月：GX-ETS（排出量取引）本格始動予定",
+     "10万トン：GX-ETSの対象となる企業等の年間CO2排出量基準",
+     "第5位：日本の世界CO2排出量順位"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.6-flash",
+    "prompt_tokens": 167353,
+    "output_tokens": 1535,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-19T15:00:34Z"
   },
   {
    "video_id": "lG0QyUsYiK4",
@@ -41162,18 +41296,6 @@
    "description": "https://youtube.com/@tbs_bloomberg\n👆チャンネル登録・高評価をよろしくお願いします\n\nMetaが約30兆円を投じ、巨大AIデータセンターの建設を予定しているのが米ルイジアナ州のリッチランド群です。湿地帯とトウモロコシ畑が広がり、米国で最も貧しい地域の一つに数えられるこの土地を選んだ理由とは？\n（ブルームバーグ 2026年5月19日 配信）\n\n▼TBS CROSS DIG with Bloomberg\nhttps://newsdig.tbs.co.jp/list/withbloomberg\n\n▼公式Xアカウント\nhttps://x.com/tbs_bloomberg \n\n#tbs #crossdig #meta",
    "channel_key": "tbs_bloomberg",
    "channel_name": "TBS CROSS DIG",
-   "status": "skipped_old",
-   "attempts": 0,
-   "added_at": "2026-11-25T11:16:16Z"
-  },
-  {
-   "video_id": "D4p8Q5KoTWY",
-   "title": "【ひろゆき&石丸伸二&後藤達也&今野忍】祝！200万人突破…今後どうする！？生配信【ReHacQ高橋弘樹】",
-   "published": "2026-11-21T17:22:24+00:00",
-   "url": "https://www.youtube.com/watch?v=D4p8Q5KoTWY",
-   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n祝！ReHacQ登録者数200万人！\nひろゆきさん、石丸伸二さん、後藤達也さん、今野忍さんと、\nReHacQのこれまでと今後についてまったり雑談します！\n\n出演者：ひろゆき\n　　　　石丸伸二\n　　　　後藤達也\n　　　　今野忍\n　　　　高橋弘樹\n\nテレビジョンフィールドホームページ\nhttps://t-field.netlify.app\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\n  / rehacq  \n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#メディア #登録者  #記念 #200万人 #生配信  #ReHacQ #リハック",
-   "channel_key": "rehacq",
-   "channel_name": "ReHacQ",
    "status": "skipped_old",
    "attempts": 0,
    "added_at": "2026-11-25T11:16:16Z"
