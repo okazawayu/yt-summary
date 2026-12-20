@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T21:00:30Z",
+ "updated_at": "2026-12-20T00:00:32Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,424 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "E5t609a95jA",
+   "title": "【ユニコーン上場の末路。儲かるのは一部の関係者だけ】ユニコーンには意味がない／一般の人が不利／管理報酬目当てのVC／CVCへの疑問／７割は小粒のまま／「上場後の倍率」を数えよ／３つの打ち手",
+   "published": "2026-12-19T23:00:28+00:00",
+   "url": "https://www.youtube.com/watch?v=E5t609a95jA",
+   "description": "━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=27st28fx&redirect=https://pivotmedia.co.jp/movie/15463\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15463&display_type=article&override=true\n\n＜ゲスト＞\n田村耕太郎｜シンガポール国立大学 リー・クアンユー公共政策大学院 兼任教授\n早大卒、慶大MBA、イエール大院等修了。山一證券、大阪日日新聞社長を経て参院議員。\n14年よりシンガポール国立大兼任教授。22年～26年一橋大ビジネススクールICS客員教授。22年よりカリフォルニア大で「アメリカ地政学プログラム」を主宰。メルマガを配信中:https://www.mag2.com/m/0001374391\n\n＜目次＞\n00:00　ダイジェスト\n01:27　ユニコーン政策の罠\n08:56　小さく上場し大きく育てる\n14:37　上場後倍率をKPIに\n22:52　日本型新興企業の未来\n\nサムネイル\n写真：iStock\n\n#ユニコーン企業 #IPO #スタートアップ #田村耕太郎 #投資 #ベンチャーキャピタル #株価暴落 #資本市場 #バリュエーション #エグジット #株式投資 #金融 #シンガポール #経営戦略 #pivot",
+   "channel_key": "pivot",
+   "channel_name": "PIVOT",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-20T00:00:32Z",
+   "summary": {
+    "tldr": [
+     "ユニコーン目標はVCなど関係者のみが潤い一般投資家が損をする構造を生む。",
+     "米ビッグテックの多くは小粒上場から数千倍に成長しており上場後成長が本質。",
+     "上場前の評価額ではなく「上場後の成長倍率」を政策のKPIに据えるべき。"
+    ],
+    "conclusion": "スタートアップの評価額を未上場のまま吊り上げるユニコーン政策は、インサイダーの売り抜けを助長し一般投資家に損失を押し付ける歪んだ市場を生み出します。本来目指すべきは、小さく上場させて一般投資家とともに大きく育てる仕組みであり、政策評価の物差しも「ユニコーンの数」から「上場後の成長倍率」へと転換する必要があります。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "スタートアップ政策におけるユニコーン至上主義への疑問",
+      "points": [
+       "上場後に一般人が安く買えて大きく成長するのが資本市場の正義であると指摘",
+       "ユニコーンやデカコーンはインサイダー取引の側面が強く一般層に富が還元されにくい構造を批判",
+       "「小粒上場」自体が悪なのではなく「小粒のまま成長しないこと」が問題であると提示"
+      ]
+     },
+     {
+      "start": "1:27",
+      "title": "なぜユニコーンを目標にすると歪みが生まれるのか",
+      "points": [
+       "政府が掲げる「ユニコーン100社」という目標は小粒上場の裏返しに過ぎず本質的でないと批判",
+       "ユニコーンの評価額は最後の出資者がつけた値に過ぎず売上や業績の実態を反映していない実態を説明",
+       "上場前に評価額を釣り上げると上場後に株価が下落し一般投資家が高値掴みさせられるリスクを指摘"
+      ]
+     },
+     {
+      "start": "6:13",
+      "title": "管理報酬目当てのVCとCVCのガバナンス欠如",
+      "points": [
+       "VCが運用額の年約2%の管理報酬目当てでファンド規模を巨大化させるインセンティブ構造を解説",
+       "官民ファンドなどの政府資金がドーピング的にVCへ流れ評価額インフレを起こしていると懸念",
+       "大手企業や地銀のCVCが「学習効果」や「シナジー」を言い訳に投資規律を緩めている実態を批判"
+      ]
+     },
+     {
+      "start": "8:56",
+      "title": "巨大上場の末路と米ビッグテックの成長モデル",
+      "points": [
+       "WeWorkの経営破綻やUberの初日公開価格割れなど過大評価されたユニコーンの失敗例を提示",
+       "未上場で時価総額が膨らみすぎると上場後の伸び代が限られ一般投資家が恩恵を受けられないと指摘",
+       "アマゾンやエヌビディアなどのビッグテックは小粒で上場した後に数千倍へと成長した歴史を説明"
+      ]
+     },
+     {
+      "start": "14:37",
+      "title": "小粒上場の実態と上場後に育てる仕組みの不足",
+      "points": [
+       "100億円未満で上場した企業の約7割が5年後も伸びておらず「上場ゴール」化している現状を分析",
+       "東証グロース市場などの新興企業を分析・フォローするアナリストや長期保有の機関投資家が不足",
+       "上場を厳しく規制するだけでなく上場後に企業を育てる監視とサポートの仕組みが不可欠と主張"
+      ]
+     },
+     {
+      "start": "17:18",
+      "title": "評価指標の転換と上場後成長を促す3つの打ち手",
+      "points": [
+       "KPIを「ユニコーンの数」から「上場後の倍率」へ変更することを提案",
+       "アナリスト配置の促進やNISAを通じた小型成長株の買い手育成を提言",
+       "創業者の売り抜けを防ぐためのロックアップ期間の長期化や業績連動型制度の導入を提案"
+      ]
+     },
+     {
+      "start": "18:53",
+      "title": "証券会社主導のIPO値付け改革と情報開示",
+      "points": [
+       "証券会社が初値高騰で儲かるよう公開価格を意図的に安値に設定する構造的問題を指摘",
+       "需要の中身の事後開示や一部入札制の再導入など透明な価格形成プロセスの必要性を提示",
+       "主幹事証券の報酬を上場後の一定期間の株価パフォーマンスに連動させる改革案を提示"
+      ]
+     },
+     {
+      "start": "23:41",
+      "title": "日本の風土に適したスタートアップ政策のあり方",
+      "points": [
+       "解雇規制や資金調達構造がシリコンバレーと異なる日本で米国の真似をすることの限界を指摘",
+       "ソロプレナーや銀行融資を活用した身の丈に合った起業形態の台頭に言及",
+       "ユニコーン幻想を捨て「小粒から大粒へ」上場後に大きく育てるエコシステムの確立を強調"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "田村耕太郎",
+      "claims": [
+       "ユニコーンやデカコーンの評価額はインサイダー取引的な性格が強く一般投資家が儲かる仕組みになっていない",
+       "マイクロソフトやアマゾンなど米ビッグテックの多くは小粒で上場した後に数千倍へと成長した",
+       "政策の評価軸を「ユニコーンの数」から「上場後の成長倍率」へ切り替えるべきである",
+       "VCの管理報酬目当ての大型化や証券会社の不透明な公開価格設定など市場構造の歪みを正すべきである"
+      ],
+      "role": "投資家／シンガポール国立大学 兼任教授"
+     },
+     {
+      "name": "佐々木紀彦",
+      "claims": [
+       "ユニコーンを増やすという政府目標自体がスタート地点で間違っているのではないか",
+       "小粒上場から大粒へと成長していくシナリオこそが市場全体を豊かにする"
+      ],
+      "role": "PIVOT CEO／番組MC"
+     }
+    ],
+    "keywords": [
+     "ユニコーン",
+     "デカコーン",
+     "IPO",
+     "小粒上場",
+     "管理報酬",
+     "ベンチャーキャピタル",
+     "公開価格",
+     "ロックアップ",
+     "上場ゴール",
+     "東証グロース"
+    ],
+    "data_points": [
+     "政府のユニコーン目標：100社（2022年目標策定）",
+     "日本のユニコーン企業数現状：8社（2024年初め時点）",
+     "官民ファンドJICのVC向けファンド規模：1号 1,200億円（2020年）、2号 2,000億円（2023年）",
+     "VCの管理報酬：運用額の年2%前後",
+     "WeWork：2019年初めの評価額470億ドル、2019年上場断念、2023年経営破綻",
+     "Uber：上場時時価総額820億ドル（2019年5月）、上場初日に公開価格割れ",
+     "アマゾン：1997年上場時時価総額4.4億ドルから約6,400倍へ成長",
+     "エヌビディア：1999年上場時時価総額約6億ドルから約8,800倍へ成長",
+     "マイクロソフト：1986年上場時時価総額約7.8億ドルから約4,700倍へ成長",
+     "アップル：1980年上場時時価総額約18億ドルから約2,700倍へ成長",
+     "アルファベット：2004年上場時時価総額約230億ドルから約180倍へ成長",
+     "100億円未満で上場した377社のうち5年後に100億円に達したのは118社（31%）、約7割は上場後に未成長（INITIAL調べ）",
+     "日本の株式投資人口：証券口座保有率で人口比3割未満",
+     "日本の新規公開株式における入札方式：1997年まで実施"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_tokens": 54844,
+    "output_tokens": 2114,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-20T00:00:32Z"
+  },
+  {
+   "video_id": "YMPrInBHF10",
+   "title": "【45憶ドル投入の効果は】独自調査では相次ぐ“基準値超え”／「腐った卵のような悪臭」／6億人に影響...胃腸の不調や爪の変形も／ガンジス川が抱える経済成長と水質汚染のジレンマ",
+   "published": "2026-12-19T23:00:26+00:00",
+   "url": "https://www.youtube.com/watch?v=YMPrInBHF10",
+   "description": "https://youtube.com/@tbs_bloomberg\n👆チャンネル登録・高評価をよろしくお願いします\n\n約6億人が頼りにするガンジス川は長年、深刻な水質汚染が課題となっていました。インドのモディ政権は約45憶ドルを投じ、浄化に努めてきましたが、その効果は？\n（ブルームバーグ 2026年11月4日 配信）\n\n▼TBS CROSS DIG with Bloomberg\nhttps://newsdig.tbs.co.jp/list/withbloomberg\n\n▼公式Xアカウント\nhttps://x.com/tbs_bloomberg \n\n#tbs #crossdig #india",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-20T00:00:32Z",
+   "summary": {
+    "tldr": [
+     "モディ政権はガンジス川浄化に45億ドル投じるも成果は限定的",
+     "衛星調査と独自検査で多くの区間における水質悪化と汚染が判明",
+     "経済成長や宗教的慣習による汚染が健康被害や土壌汚染を招く"
+    ],
+    "conclusion": "モディ政権は巨額の資金を投じてガンジス川の浄化プロジェクトを推進してきたものの、急速な都市化、工業排水、宗教的慣習などの影響により依然として広範囲で深刻な汚染が続いています。衛星データや独自の水質検査では改善が見られる区間はごく一部にとどまっており、インドの経済成長と環境保護の間にある大きなジレンマが浮き彫りになっています。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "ガンジス川の重要性とモディ政権の浄化公約",
+      "points": [
+       "ガンジス川は約6億人の暮らしを支え、インドのGDPの40%以上に関与している",
+       "急速な経済成長によって川の汚染が深刻化し、腐った卵のような悪臭を放つ箇所もある",
+       "モディ首相は2014年に就任後、45億ドルを投じる浄化計画「ナマミ・ガンゲ」を打ち出した"
+      ]
+     },
+     {
+      "start": "2:49",
+      "title": "ハリドワールにおける取り組みと表面化する課題",
+      "points": [
+       "宗教都市ハリドワールでは官民連携で最新の汚水処理施設が建設された",
+       "衛星データの分析では、モンスーン前後を通じて水の濁度が増していることが判明した",
+       "川底の工事や砂の採掘、祭礼時に押し寄せる数百万規模の巡礼者が処理能力を超過させている"
+      ]
+     },
+     {
+      "start": "4:19",
+      "title": "流域住民の健康被害と食物連鎖への影響",
+      "points": [
+       "下流のジャナ村では住民が皮膚病、胃腸の感染症、爪の変形などの健康被害を訴えている",
+       "かつて盛んだった花の栽培など農業にも深刻な悪影響が出ている",
+       "ヒ素などの有害物質を含んだ農業用水を通じて、汚染物質がインド全体の食料へ広がっている懸念がある"
+      ]
+     },
+     {
+      "start": "5:45",
+      "title": "工業都市カンプールと皮革産業の排水問題",
+      "points": [
+       "皮革産業の中心地カンプールでは、処理施設がある一方で小規模工場による未処理排水の垂れ流しが見られる",
+       "地元住民の証言通り、夜間に未処理の黒い汚水が川へ直接排出されている現場が確認された",
+       "IITカラグプール校の検査では、カンプールの水質汚染数値が飲用水基準の2倍以上を記録した"
+      ]
+     },
+     {
+      "start": "9:01",
+      "title": "聖地バラナシでのインフラ整備と宗教的慣習のジレンマ",
+      "points": [
+       "モディ首相の選挙区であるバラナシでは巨額の資金が投じられ景観が生まれ変わった",
+       "景観整備の一方で水質は依然として危険なままであり、遊泳や飲用には適さない状態が続く",
+       "毎日数万人の沐浴や火葬による遺灰・遺体の流送など、宗教的慣習が大きな汚染源となっている"
+      ]
+     },
+     {
+      "start": "11:08",
+      "title": "地下水の過剰汲み上げと全体の検証結果",
+      "points": [
+       "川を潤していた地下水の過剰な汲み上げにより、川の自浄能力や水量が損なわれている",
+       "ナマミ・ガンゲ計画の予算は2025年までに約半分しか使われていない",
+       "衛星データ分析によると、過去10年で水質改善が確認された区間は全体の約10分の1にとどまる"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "ナレンドラ・モディ",
+      "claims": [
+       "ガンジス川は清らかであるべきであり、国家政策の柱として再生に取り組む"
+      ],
+      "role": "インド首相"
+     },
+     {
+      "name": "ラム・キショール・ニシャド",
+      "claims": [
+       "川の汚染水によって手足の爪が変形し、胃腸の不調に悩まされている",
+       "水質悪化により農作物の栽培ができなくなり、縁談相手からも敬遠される"
+      ],
+      "role": "ジャナ村の農民"
+     },
+     {
+      "name": "スワミ・シヴァナンド・サラスワティ",
+      "claims": [
+       "信仰の対象であるガンジス川がハリドワールから破壊されている",
+       "砂の乱掘によって産卵場所が奪われ、昔いた大きなカメなどの生態系が消えた"
+      ],
+      "role": "マトリ・サダン・アシュラム創設者"
+     }
+    ],
+    "keywords": [
+     "ガンジス川",
+     "モディ首相",
+     "ナマミ・ガンゲ計画",
+     "水質汚染",
+     "ハリドワール",
+     "カンプール",
+     "バラナシ",
+     "皮革産業",
+     "下水処理施設",
+     "濁度"
+    ],
+    "data_points": [
+     "ガンジス川に依存する人口：約6億人",
+     "ガンジス川流域が生み出すインドGDPの割合：40%以上",
+     "モディ政権が約束した浄化予算：45億ドル",
+     "ハリドワールでの1日の巡礼者数：約750万人",
+     "バラナシで毎日沐浴する人数：約4万〜5万人",
+     "ジャナ村の井戸水フッ化物濃度：4.40mg/L（許容基準1.0mg/Lの4倍以上）",
+     "ジャナ村の井戸水硝酸塩濃度：98.33mg/L（許容基準45mg/Lの2倍以上）",
+     "カンプールの生物化学的酸素要求量（BOD）：4.46mg/L（飲用水基準2mg/L以下、沐浴基準3mg/L以下）",
+     "衛星データで水質改善が確認された区間：約10区間に1区間（約10%）",
+     "ナマミ・ガンゲ計画の予算消化状況：2025年までに約半分",
+     "政府が「誰もが沐浴できる水質」達成の目標とする時期：2029年総選挙前"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_tokens": 27949,
+    "output_tokens": 1669,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-20T00:00:32Z"
+  },
+  {
+   "video_id": "iz3t1Aet2IM",
+   "title": "【対中規制】アメリカの金融措置は失敗？",
+   "published": "2026-12-19T21:00:29+00:00",
+   "url": "https://www.youtube.com/shorts/iz3t1Aet2IM",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n\n\n#大川智宏 #今井翔太 #松尾英里子 #AI #半導体 #NVIDIA #OpenAI #Anthropic #楽待\n#Shorts\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-20T00:00:32Z"
+  },
+  {
+   "video_id": "bWz307V_eQM",
+   "title": "【夫婦でサラ卒】15棟169室・家賃年収1億円まで拡大した「買う順番」の戦略",
+   "published": "2026-12-19T21:00:28+00:00",
+   "url": "https://www.youtube.com/watch?v=bWz307V_eQM",
+   "description": "▼動画の完全版（50分）はこちら▼\nhttps://www.rakumachi.jp/news/video/410878?uiaid=youtube\n\nいつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n▼実践的で役立つ不動産投資に特化した動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n▼おすすめの関連動画▼\nhttps://youtu.be/cePa_TKkJTQ\nhttps://youtu.be/_-JRfWDAblg\n\nーー[チャプター]ーー\n00:00 オープニング\n02:03 前回出演後の反響\n03:15 この1年で7棟→15棟に拡大\n04:10 夫婦そろってサラリーマンを卒業\n07:23 専業になって変わった心境\nーーーーーーーーーー\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#楽待 #不動産投資 #不動産 #物件 #大家 #投資家 #融資 \n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではあり",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "done",
+   "attempts": 0,
+   "added_at": "2026-12-20T00:00:32Z",
+   "summary": {
+    "tldr": [
+     "投資開始約3年半で7棟から15棟169室へ規模を急拡大",
+     "満室想定の家賃年収は1億円を突破し夫婦そろって脱サラを達成",
+     "融資枠を使い切り専業大家として事業拡大を進める決意を語る"
+    ],
+    "conclusion": "夫婦個人の名義と法人を戦略的に使い分けることで、投資開始から約3年半で15棟169室、家賃年収約1億円を達成し専業大家となった。しかし金利上昇などの環境変化を踏まえると悠々自適とはいかず、さらなる買い増しに向けたスタートラインに立ったという認識で事業に取り組んでいる。",
+    "chapters": [
+     {
+      "start": "0:00",
+      "title": "オープニングと出演者の紹介",
+      "points": [
+       "1年前に出演した関西在住の夫婦大家が再び登場",
+       "夫婦それぞれの個人名義と法人の3ルートで規模を拡大してきた経緯を紹介"
+      ]
+     },
+     {
+      "start": "2:00",
+      "title": "前回出演後の反響",
+      "points": [
+       "大家仲間だけでなく知らない人からも声をかけられるなど大きな反響があった",
+       "動画を通じて周囲とのコミュニケーションが取りやすくなった"
+      ]
+     },
+     {
+      "start": "3:15",
+      "title": "1年で7棟から15棟・家賃年収1億円へ拡大",
+      "points": [
+       "この1年間で8棟増加し、合計15棟169室（購入予定含む）に到達",
+       "満室想定の家賃年収はひとつの区切りである1億円を突破した"
+      ]
+     },
+     {
+      "start": "4:10",
+      "title": "夫婦そろってサラリーマンを卒業した理由",
+      "points": [
+       "夫は東京本社への転勤辞令を機に、不動産活動への影響を考慮して3月に退職",
+       "妻は残っていたアパートローンの融資枠を限界まで使い切る調整を行い6月に退職"
+      ]
+     },
+     {
+      "start": "7:20",
+      "title": "専業大家になって変わったこと・心境",
+      "points": [
+       "専業になったことで不動産を本格的な事業として捉える意識が強まった",
+       "金利上昇や返済負担を考慮すると余裕はなく、ここからがスタートラインと捉えている",
+       "生活の安定のためには今後も物件の買い増しを継続していく必要があると言及"
+      ]
+     }
+    ],
+    "speakers": [
+     {
+      "name": "フーフ大家（夫）",
+      "claims": [
+       "最大限購入を進めるためには金融機関や属性を使う順番の戦略が一番重要である",
+       "東京への転勤で不動産活動に支障が出ることを避け、年度末で会社を退職した",
+       "専業になったことでこれまで以上に事業として不動産に取り組む自覚が強まった"
+      ],
+      "role": "ゲスト・不動産投資家"
+     },
+     {
+      "name": "フーフ大家（妻）",
+      "claims": [
+       "夫婦を切り離して1個人として進めることで全体の融資枠を広げることができる",
+       "残っていたアパートローンの融資枠を使い切らずに退職するのはもったいないため調整して退職した",
+       "金利上昇もあり家賃年収1億円でも悠々自適とはいかず、さらなる買い増しが必要である"
+      ],
+      "role": "ゲスト・不動産投資家"
+     }
+    ],
+    "keywords": [
+     "不動産投資",
+     "アパートローン",
+     "融資枠",
+     "専業大家",
+     "サラ卒",
+     "家賃年収1億円"
+    ],
+    "data_points": [
+     "2023年3月",
+     "7棟83室",
+     "15棟169室",
+     "約5500万円",
+     "約1億円",
+     "約3年半",
+     "3月（夫の退職時期）",
+     "6月（妻の退職時期）"
+    ]
+   },
+   "summary_meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_tokens": 18636,
+    "output_tokens": 1033,
+    "analyzed_until": "100分",
+    "truncated": false
+   },
+   "summarized_at": "2026-12-20T00:00:32Z"
+  },
+  {
+   "video_id": "OtnZqQyQaWQ",
+   "title": "【呉座勇一vs高橋弘樹】坂本龍馬は過大評価？英雄像の崩壊…幕末史の新常識とは？【ReHacQ】",
+   "published": "2026-12-19T18:56:17+00:00",
+   "url": "https://www.youtube.com/watch?v=OtnZqQyQaWQ",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nビジネスパーソンにとって役にたつ教養を楽しく学んでいく番組\n「ReHacQリベラルアーツ」\n今回は国際日本文化研究センター准教授の呉座勇一さんにお越しいただき、\n歴史を動かす要因や薩長同盟の龍馬像と史実、\nなぜ坂本龍馬が人気なのか語っていただきました！\n\n出演者：呉座勇一（国際日本文化研究センター 准教授）\n　　　　高橋弘樹\n\n呉座勇一さんの著書『日本史　リーダーの通信簿』\nhttps://amzn.asia/d/0aDPKJar\n\n\n▼おすすめ動画▼\n【呉座勇一vs高橋弘樹】武士道は嘘だった？メンツが最優先、武士の起源とは？【ReHacQ】\nhttps://youtu.be/xkmlX5kigSU\n\n【野村泰紀vs宇宙の終わり】衝撃！物理学者が予測する宇宙の最後とは？【ReHacQ高橋弘樹】\nhttps://youtu.be/-11_WOIBy0A\n\n【呉座勇一vs高橋弘樹】室町幕府が激怒...戦が絶えない中世の関東とは？【ReHacQ】\nhttps://youtu.be/d1afurwKrfY\n\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#坂本龍馬 #織田信長 #幕末 #徳川慶喜 #司馬遼太郎 #ReHacQ #リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-20T00:00:32Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
+  },
   {
    "video_id": "ii9KZBBBlTE",
    "title": "【高橋弘樹vsひろゆき】聞きたいニュース！視聴者の質問に答えるニュース番組【ReHacQ生配信】",
@@ -41364,66 +41782,6 @@
    "published": "2026-11-23T08:40:14+00:00",
    "url": "https://www.youtube.com/shorts/MDw-K5xHTX0",
    "description": "Z世代が電話を嫌がる本当の理由 #篠原梨菜 #genz #tbs #crossdig",
-   "channel_key": "tbs_bloomberg",
-   "channel_name": "TBS CROSS DIG",
-   "status": "skipped_old",
-   "attempts": 0,
-   "added_at": "2026-11-25T11:16:16Z"
-  },
-  {
-   "video_id": "qwkmAtNtu2c",
-   "title": "【“本好き”1936人×Page Turners＝熱狂空間】「東京ブックファイト」公開収録SP／三宅香帆がリングで語る「本を読む意味」／AIが作れない“熱とリアル”／小説が自分のモヤモヤを代弁する",
-   "published": "2026-11-23T01:00:13+00:00",
-   "url": "https://www.youtube.com/watch?v=qwkmAtNtu2c",
-   "description": "https://youtube.com/@tbs_bloomberg\n👆チャンネル登録・高評価をよろしくお願いします\n\nhttps://cp.info.tbs.co.jp/dig_newsletter\n👆ニューズレター登録はコチラ\n\n◆三宅さんと竹下が読んだ本の全リスト（全エピソード分、再読含む）◆\nhttps://docs.google.com/document/d/1X83HyGtnX_1WBWzv9lK_wDdZUQNGfi8ab4465dRTopQ/edit?tab=t.ieqjee2d5dvk\n\n文芸評論家の三宅香帆さんと竹下隆一郎が、本の魅力や読書の楽しさをお届けする『Page Turners』。今回は特別回！ 11月12日に後楽園ホールで開催した『東京ブックファイト』で行った公開収録の一本目です。\n本好きが一堂に会し、延べ入場者数は1,936人。\n“格闘技の聖地”は“本の聖地”へと姿を変えました。\n熱気に包まれたリング上での“本と言葉の真剣勝負”を、ぜひご覧ください。\n\n※「東京ブックファイト」で実施したトークショーなどは、動画の準備が整い次第、順次配信いたします、今しばらくお待ちください。\n\n＜出演＞\n▼三宅香帆\n文芸評論家。1994年高知県生まれ。京都市立芸術大学非常勤講師。京都大学人間・環境学研究科博士後期課程中退。\nリクルート社を経て独立。主に文芸評論、社会批評などの分野で幅広く活動。\n著書『なぜ働いていると本が読めなくなるのか』で「新書大賞2025」を受賞。\nYoutubeチャンネル： / @kahomiyake\n\n・書籍紹介（※リンクはAmazonアソシエイトを利用しています。）\n『それを読むたび思い出す』三宅香帆／早川書房\nhttps://link.amazon/B0b4RkfyA\n\n『推したちとどう生きるか』三宅香帆／新潮社\nhttps://link.amazon/B0eunGeBi\n\n▼竹下隆一郎\n朝日新聞を退社後、2016年から2021年6月までハフポスト日本版編集長。\n2021年8月にビジネス映像メディアPIVOTの創業メンバーに。\n2024年11月よりTBSテレビ特任執行役員、「TBS CROSS DIG with Bloomberg」のチーフコンテンツオフィサーを務める。\nＸ（旧ツイッター）： @ryuichirot\nメール：takeshita.ryuichiro@tbs.co.jp\n\n・書籍紹介（※リンクはAmazonアソシエイトを利用しています。）\n『日本人が知らないアメリカ　福音派、AI、ジャズ、テック右派、そして選挙』\n加藤喜之・竹下隆一郎／文藝春秋\nhttps://amzn.to/3Tniy1V\n\n『AI時代の言論ー変わるメディアと安全保障』竹下隆一郎（岩波新書）\nhttps://amzn.asia/d/07yBDrp8\n\n＜これまでの『Page Turners』動画はこちら＞\nhttps://www.youtube.com/playlist?list=PLXqW0TzOy8Aimy0BSCJpdNTHHpW3kGBYT\n\n＜チャプター＞\n00:00～　TOKYO BOOK FIGHT in 後楽園ホールを終えて\n01:16～　オープニング、ブックリスト\n03:09～　『グレー・ラブストーリーズ』島本理生\n04:38～　好きな作家だからこそ短編集を読みたい\n05:56～　『たりる生活』群ようこ\n07:06～　『きずもの』西加奈子\n10:30～　竹下さん、文フリに行きました\n11:35～　『戦争の世",
-   "channel_key": "tbs_bloomberg",
-   "channel_name": "TBS CROSS DIG",
-   "status": "skipped_old",
-   "attempts": 0,
-   "added_at": "2026-11-25T11:16:16Z"
-  },
-  {
-   "video_id": "kqhedBCBQFc",
-   "title": "【菊地直子が独占告白②】衝撃！逮捕の瞬間…被害者への想いは？麻原彰晃氏の評価は？【ReHacQ高橋弘樹vs元オウム真理教信者】",
-   "published": "2026-11-22T11:00:07+00:00",
-   "url": "https://www.youtube.com/watch?v=kqhedBCBQFc",
-   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n「ReHacQSP」\n今回は、元オウム真理教信者で地下鉄サリン事件の被疑者として\n特別指名手配され、当時「走る爆弾娘」と報じられる中、\n17年間の逃亡の末に逮捕・起訴、最高裁で無罪が確定した\n菊地直子さんにお越しいただき、メディア初出演・独占でたっぷりお話しをお伺いした続編です。\n逮捕の瞬間…\n拘置所での生活は？\n被害者への想い…\n麻原彰晃氏への想いは？\n\n出演者：\n菊地直子（元オウム真理教信者）\n高橋弘樹\n\n▼菊地直子さんのご著書はこちら▼\n『逃亡犯 「走る爆弾娘」と呼ばれて』\nhttps://amzn.asia/d/0gfvszPW\n\n▼この動画の前半はこちら▼\n【緊急出演！独占告白】元指名手配犯 菊地直子！17年の逃亡…なぜ？！地下鉄サリン事件後逃げたワケは？逮捕の経緯は？無罪確定でも…【ReHacQ高橋弘樹vs元オウム真理教信者】\nhttps://youtu.be/1CqVQj5yKkk\n\n▼おすすめ動画▼\n【高橋弘樹vs冤罪】証拠捏造...刑事司法の闇を衝撃告白！郵便不正事件の裏側とは？村木厚子【ReHacQ】\nhttps://youtu.be/PTUa4PxfT7Q\n\n【自民党vs検察】緊迫！なぜ反対？再審法⋯検察が自民党案拒絶するワケ【ReHacQ高橋弘樹】\nhttps://youtu.be/SQqG89egtk4\n\n【林真理子が緊急出演】120分ガチ人生相談！50代は危機？80代は終わり？一番辛かった時は？恋愛,仕事,人生振り返りSP【ReHacQ高橋弘樹vs箕輪厚介】\nhttps://youtu.be/qb6hvQpwVyg\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#オウム真理教 #地下鉄サリン事件 #無罪 #麻原彰晃 #指名手配 #逃亡 #冤罪 #司法 #起訴 #ReHacQ #リハック",
-   "channel_key": "rehacq",
-   "channel_name": "ReHacQ",
-   "status": "skipped_old",
-   "attempts": 0,
-   "added_at": "2026-11-25T11:16:16Z"
-  },
-  {
-   "video_id": "edYq2nQGjA8",
-   "title": "【高橋弘樹vs数学の難問】167年未解決問題…AIが「リーマン予想」を証明か？アンソロピックの数学者がなぜ？【今井翔太vs加藤文元】",
-   "published": "2026-11-22T09:00:09+00:00",
-   "url": "https://www.youtube.com/watch?v=edYq2nQGjA8",
-   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n米アンソロピックに所属する数学者のレベント・アルポーゲ氏が\n11月20日（現地時間）、自身のWebサイトで同社のAI「Claude」と共に、数学の未解決問題「リーマン予想」の証明を見つけたと声明を発表\nそもそも「リーマン予想」とはなんなのか？\nAI界、数学界にどのような影響が出るのか、\n加藤文元さんと今井翔太さんにお越しいただき、\nじっくりお話を伺いました\n\n\n出演者：加藤文元（ZEN大学教授 東京工業大学名誉教授）\n　　　　今井翔太（JAIST教授）\n　　　　高橋弘樹\n\n\n▼おすすめ動画▼\n【ReHacQ生配信】AIで数学を証明!?IUT理論は正しいのか【高橋弘樹vs川上量生vs野村泰紀vs加藤文元】\nhttps://youtube.com/live/b6JlM_nrM3M\n\n【高橋弘樹vs天才数学者】もなかも組織論も数学で説明できた！？「それ圏論やないか」ミルクボーイでわかる数学の世界【ReHacQ R大学】\nhttps://youtu.be/QTL9TIWfX-4\n\n【ReHacQ緊急生配信】AI株急落…NVIDIA騒動どうなる？アンソロピック上場の影響は？勢力図は変わる？【後藤達也vs今井翔太】\nhttps://youtube.com/live/ITR1D_nMP1U\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#数学 #方程式 #幾何学 #ai #生成ai #ReHacQ #リハック",
-   "channel_key": "rehacq",
-   "channel_name": "ReHacQ",
-   "status": "skipped_old",
-   "attempts": 0,
-   "added_at": "2026-11-25T11:16:16Z"
-  },
-  {
-   "video_id": "F0wm-F79Z0w",
-   "title": "自分の「暮らし」に自信がない人におすすめの一冊 #篠原梨菜 #tbs #crossdig #books",
-   "published": "2026-11-22T00:40:11+00:00",
-   "url": "https://www.youtube.com/shorts/F0wm-F79Z0w",
-   "description": "自分の「暮らし」に自信がない人におすすめの一冊 #篠原梨菜  #tbs #crossdig #books",
-   "channel_key": "tbs_bloomberg",
-   "channel_name": "TBS CROSS DIG",
-   "status": "skipped_old",
-   "attempts": 0,
-   "added_at": "2026-11-25T11:16:16Z"
-  },
-  {
-   "video_id": "r2EPHVsVWz0",
-   "title": "【巨額投資のウラに“破格の税優遇”】地元住民の雇用義務なし／投資家にリスク転嫁も／州の政治家が“後押し”？／「マンハッタン級」データセンターで繁栄？それとも廃墟化？",
-   "published": "2026-11-21T23:00:16+00:00",
-   "url": "https://www.youtube.com/watch?v=r2EPHVsVWz0",
-   "description": "https://youtube.com/@tbs_bloomberg\n👆チャンネル登録・高評価をよろしくお願いします\n\nMetaが約30兆円を投じ、巨大AIデータセンターの建設を予定しているのが米ルイジアナ州のリッチランド群です。湿地帯とトウモロコシ畑が広がり、米国で最も貧しい地域の一つに数えられるこの土地を選んだ理由とは？\n（ブルームバーグ 2026年5月19日 配信）\n\n▼TBS CROSS DIG with Bloomberg\nhttps://newsdig.tbs.co.jp/list/withbloomberg\n\n▼公式Xアカウント\nhttps://x.com/tbs_bloomberg \n\n#tbs #crossdig #meta",
    "channel_key": "tbs_bloomberg",
    "channel_name": "TBS CROSS DIG",
    "status": "skipped_old",
