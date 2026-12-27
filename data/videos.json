@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:00:31Z",
+ "updated_at": "2026-12-27T00:00:30Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -23,6 +23,31 @@
   }
  ],
  "videos": [
+  {
+   "video_id": "k5E1aBQ-N0g",
+   "title": "【政府が詐欺ビジネス 国民と戦うため】世界最高級のルビーも武装勢力の標的に／子ども2人を連れ国外脱出…しわ寄せは市民に／世界が報じない“複雑すぎる背景“",
+   "published": "2026-12-26T23:00:36+00:00",
+   "url": "https://www.youtube.com/watch?v=k5E1aBQ-N0g",
+   "description": "https://youtube.com/@tbs_bloomberg\n👆チャンネル登録・高評価をよろしくお願いします\n\n今でもミャンマーで続く内戦。ブルームバーグは現地に入り、戦争の資金源となっている「ダークマネー」の行方を追跡取材しました。\n（ブルームバーグ 2026年8月19日 配信）\n\n▼TBS CROSS DIG with Bloomberg\nhttps://newsdig.tbs.co.jp/list/withbloomberg\n\n▼公式Xアカウント\nhttps://x.com/tbs_bloomberg \n\n#tbs #crossdig #myanmar",
+   "channel_key": "tbs_bloomberg",
+   "channel_name": "TBS CROSS DIG",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-27T00:00:30Z",
+   "last_error": "Gemini混雑のため次回再試行（HTTP 503: {'error': {'code': 503, 'message': 'This model is currently experienci）"
+  },
+  {
+   "video_id": "LjQLb3cz6XY",
+   "title": "【注目銘柄】2027年はエネルギーの年？",
+   "published": "2026-12-26T21:00:30+00:00",
+   "url": "https://www.youtube.com/shorts/LjQLb3cz6XY",
+   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n\n\n#AI半導体 #2027年相場展望 #NVIDIA #キオクシア #大川智宏 #もふ社長 #オモロー山下 #楽待\n#Shorts\n\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
+   "channel_key": "rakumachi",
+   "channel_name": "楽待",
+   "status": "skipped_short",
+   "attempts": 0,
+   "added_at": "2026-12-27T00:00:30Z"
+  },
   {
    "video_id": "MLT3dUM0jJA",
    "title": "【高橋弘樹vs今野忍】まったり雑談配信【ReHacQ生配信】",
@@ -40752,169 +40777,6 @@
     "truncated": false
    },
    "summarized_at": "2026-12-05T12:00:43Z"
-  },
-  {
-   "video_id": "BlwT3CuNj2M",
-   "title": "【中国の高級刑務所】まるで高級ホテル!? 共産党幹部が入る「秦城監獄」",
-   "published": "2026-12-03T03:00:37+00:00",
-   "url": "https://www.youtube.com/shorts/BlwT3CuNj2M",
-   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#峯村健司 #柯隆 #興梠一郎 #中国 #中国共産党 #共産主義 #NVIDIA #フアンCEO #スパイ #中国経済 #楽待\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
-   "channel_key": "rakumachi",
-   "channel_name": "楽待",
-   "status": "skipped_short",
-   "attempts": 0,
-   "added_at": "2026-12-04T09:00:43Z"
-  },
-  {
-   "video_id": "E6RGii3Mc9Q",
-   "title": "【高橋弘樹vsアルコール依存】あなたは依存症？断酒できないのは意思の弱さ？高橋の断酒体験とは【ReHacQvs垣渕洋一】",
-   "published": "2026-12-03T02:28:51+00:00",
-   "url": "https://www.youtube.com/watch?v=E6RGii3Mc9Q",
-   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n今回は、東京アルコール医療総合センター・センター長の垣渕洋一さんに\nアルコール依存の実態や依存を断つ方法について、お話を伺いました。\n\n出演者：垣渕洋一（東京アルコール医療総合センター・センター長）\n　　　　高橋弘樹\n\n▼おすすめ動画▼\n【清水宏保vs田中渓】緊張は消さなくて良い？世界一が実践！金メダリストの本番力とは？【ReHacQ】\nhttps://youtu.be/3K9LsvR2UVI\n\n【人生を変える発信術】趣味と仕事…自ら動けば勝てる！？遠回りを強みにする方法とは？【プチ鹿島＆田中渓＆ReHacQ】\nhttps://youtu.be/nlmwYo_OlSE\n\n【動画戦略vs企業PR】商品は売り込まない！？老舗書店「有隣堂」…企業動画の勝ち筋とは？【有隣堂＆ReHacQ】\nhttps://youtu.be/vs8fCPkdYcM\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://twitter.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#依存症 #アルコール #アル中 #酒 #禁酒 #ReHacQ #リハック",
-   "channel_key": "rehacq",
-   "channel_name": "ReHacQ",
-   "status": "done",
-   "attempts": 1,
-   "added_at": "2026-12-03T07:00:47Z",
-   "summary": {
-    "tldr": [
-     "アルコール依存症は脳のコントロール障害であり、意志の弱さではなく医療的治療が必要な精神疾患である。",
-     "依存症と診断される人のうち実際の治療経験者は約20人に1人で、多くの患者が無自覚なまま重症化している。",
-     "回復には離脱症状の安全な克服、ストレス背景の分析、運動や自助グループなどの代替手段の活用が有効である。"
-    ],
-    "conclusion": "アルコール依存症はドーパミン等の脳内物質が関係するコントロール障害であり、個人の意志だけで解決するのは困難です。受診率が極めて低い現状に対し、減酒補助薬や外来アプリ、自助グループなどを活用しつつ、早期に専門医療と繋がることが重要です。",
-    "chapters": [
-     {
-      "start": "0:00",
-      "title": "登壇者紹介と高橋氏の断酒体験",
-      "points": [
-       "高橋弘樹氏が過去の飲酒習慣と10年前の断酒成功体験を明かす",
-       "アルコール依存症治療の専門医である垣渕洋一医師の紹介"
-      ]
-     },
-     {
-      "start": "3:59",
-      "title": "アルコール依存症のメカニズム",
-      "points": [
-       "アルコールが脳の報酬系に作用しドーパミンを放出させる仕組み",
-       "飲酒の繰り返しにより脳に「コントロール障害」が生じる"
-      ]
-     },
-     {
-      "start": "8:06",
-      "title": "アルコールの強い依存性と歴史的背景",
-      "points": [
-       "アカゲザル実験で示されたモルヒネと同等レベルの強い欲求効果",
-       "歴史的に「百薬の長」として身近に存在してきたため規制が難しい現状"
-      ]
-     },
-     {
-      "start": "11:10",
-      "title": "離脱症状と脳神経への影響",
-      "points": [
-       "アルコールが切れることで交感神経が過剰興奮し、手の震えや発汗、幻覚が起こる",
-       "重症化や離脱せん妄を放置するとコルサコフ症候群（認知症症状）に至る危険性"
-      ]
-     },
-     {
-      "start": "14:09",
-      "title": "依存症に対する世間の認知と実態",
-      "points": [
-       "国勢調査データの紹介：疾患としての認識と「意志が弱い」という偏見",
-       "依存症該当者のうち実際に治療を受けているのは20人に1人程度という低さ"
-      ]
-     },
-     {
-      "start": "18:20",
-      "title": "日常に現れる依存症の兆候と減酒の工夫",
-      "points": [
-       "若い世代では臓器障害よりも先に鬱症状や仕事のパフォーマンス低下が現れる",
-       "飲酒の動機（ストレス・失意・孤独など）を紐解き代用品や代替行動を探る大切さ"
-      ]
-     },
-     {
-      "start": "25:00",
-      "title": "お酒に代わる楽しみと代替手段",
-      "points": [
-       "甘いものや運動（ボクシング等）によるドーパミン補給効果",
-       "断酒会やAA（自助グループ）など理解者と繋がるコミュニティの重要性"
-      ]
-     },
-     {
-      "start": "30:30",
-      "title": "お酒の適量と医療受診へのハードル",
-      "points": [
-       "純アルコール換算の適正量（男性20-40g、女性10-20g）の解説",
-       "入院患者の8割は自覚がなく、家族等に促されて受診している現実"
-      ]
-     },
-     {
-      "start": "35:40",
-      "title": "高橋弘樹の断酒体験と患者の特性",
-      "points": [
-       "高橋氏が1ヶ月間の離脱症状を耐え抜いて自力で断酒したプロセス",
-       "垣渕医師による分析：意思の弱さではなく「頑固さ」が断酒の方向転換に働く"
-      ]
-     },
-     {
-      "start": "42:50",
-      "title": "お酒と社会の健康的な向き合い方",
-      "points": [
-       "1920年代アメリカの禁酒法失敗が示す強制規制の難しさ",
-       "パッチテストで自分の体質を知り、適量飲酒と正しい理解のもと付き合う重要性"
-      ]
-     }
-    ],
-    "speakers": [
-     {
-      "name": "垣渕洋一",
-      "claims": [
-       "アルコール依存症は脳の報酬系や自律神経に異常をきたすコントロール障害である",
-       "依存症患者約60万〜100万人のうち治療を受けているのは約5万人（約20人に1人）に過ぎない",
-       "回復には薬物療法、運動、自助グループ、飲酒動機の紐解きなど多面的なサポートが不可欠である"
-      ],
-      "role": "東京アルコール医療総合センター センター長 / 医師"
-     },
-     {
-      "name": "高橋弘樹",
-      "claims": [
-       "過去にアルコール依存予備軍だったが、1ヶ月の辛い時期を耐え抜き完全断酒に成功した",
-       "喉越しの爽快感の代替としてノンアルコールビールが役立った",
-       "アルコール依存症は意志の問題ではなく病気であり、世間の偏見をなくして病院受診を促すべきだ"
-      ],
-      "role": "株式会社tonari 代表取締役社長 / 映像ディレクター"
-     }
-    ],
-    "keywords": [
-     "アルコール依存症",
-     "離脱症状",
-     "ドーパミン",
-     "コントロール障害",
-     "垣渕洋一",
-     "高橋弘樹",
-     "減酒",
-     "断酒",
-     "自助グループ",
-     "適量飲酒"
-    ],
-    "data_points": [
-     "アルコール依存症の診断基準を満たす推計人数: 60万人〜100万人",
-     "実際に入院・外来治療を受けている患者数: 約5万人（該当者の約20人に1人）",
-     "垣渕医師が主治医として担当した依存症患者数: 2,000人以上（病棟全体で6,000〜7,000人）",
-     "成増厚生病院での年間アルコール依存症入院患者数: 300人以上",
-     "入院時に自らが依存症であると認識していない患者の割合: 8割",
-     "1日の推奨純アルコール摂取量: 男性 20g〜40g、女性 10g〜20g",
-     "依存症が「飲酒をコントロールできない精神疾患である」と知っている人の割合（内閣府調査）: 76.5%"
-    ]
-   },
-   "summary_meta": {
-    "model": "gemini-3.5-flash",
-    "prompt_tokens": 99224,
-    "output_tokens": 1695,
-    "analyzed_until": "100分",
-    "truncated": false
-   },
-   "summarized_at": "2026-12-04T02:00:43Z"
   }
  ]
 }
