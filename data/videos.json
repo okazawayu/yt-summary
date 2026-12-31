@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T15:00:34Z",
+ "updated_at": "2026-12-31T18:00:31Z",
  "channels": [
   {
    "key": "tbs_bloomberg",
@@ -516,7 +516,7 @@
    "channel_key": "rehacq",
    "channel_name": "ReHacQ",
    "status": "pending",
-   "attempts": 1,
+   "attempts": 2,
    "added_at": "2026-12-31T12:00:30Z",
    "last_error": "HTTP 400: {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': 'INVALID_ARGUMENT'}}"
   },
@@ -4923,6 +4923,19 @@
     "truncated": false
    },
    "summarized_at": "2026-12-29T09:00:45Z"
+  },
+  {
+   "video_id": "jPVNNnQaf70",
+   "title": "【高橋弘樹vs天皇制】昭和天皇の戦争責任とは？GHQはなぜ天皇を守ったのか？戦後日本を左右した天皇制の真実に迫る！【ReHacQvs河西秀哉】",
+   "published": "2026-12-29T02:31:41+00:00",
+   "url": "https://www.youtube.com/watch?v=jPVNNnQaf70",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\nビジネスパーソンにとって役にたつ教養を楽しく学んでいく番組\n「ReHacQリベラルアーツ」\n今回は、近現代の皇室史を研究する名古屋大学教授の河西秀哉さんにお越しいただき、昭和天皇の戦争責任や、なぜ戦後も天皇制が存続したのか、GHQによる天皇制維持の背景、さらに象徴天皇の役割と皇室をめぐるメディア報道の変遷について語っていただきました！\n\n出演者：河西秀哉（名古屋大学大学院人文学研究科教授）\n　　　　高橋弘樹\n\n河西秀哉さんの著書『〈退位〉の終戦史 』\nhttps://www.keio-up.co.jp/book/b10171183.html\n\n▼おすすめ動画▼\n【呉座勇一vs高橋弘樹】自己PRの天才！実力は普通…なぜ歴史に名を残した？【ReHacQ】\nhttps://youtu.be/NXtX9wBdtFg?si=HIGfFWwFm__DyEEx\n\n【高橋弘樹vs神学者】なぜ天皇に反逆？忠臣が暴走…二・二六事件の矛盾とは？【ReHacQvs森島豊】\nhttps://youtu.be/NXwO7tZAjZk?si=EBWgLwxxSKNPSXYn\n\n【高橋弘樹vs元宮内庁職員】皇室のお金と暮らしの実態とは？紀子さま写真騒動の真相...皇室報道の裏側【ReHacQ】\nhttps://youtu.be/V8xquT8h4ig?si=s6fHSEULMzyU8X1N\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/...\n・Android版URL\nhttps://play.google.com/store/apps/de...\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.com/settings/plan-list\n\n●Xでは今後のラインナップなどお知らせします！\nhttps://x.com/ReHacQ\n\n●番組タイアップ等のお問い合わせはこちら\nhttps://to-na-ri.jp/\n\n#昭和天皇 #昭和天皇の戦争責任 #天皇制 #象徴天皇制 #GHQ #マッカーサー #戦後日本 #日本近現代史 #皇室 #皇室史 #歴史解説 #ReHacQ＃リハック",
+   "channel_key": "rehacq",
+   "channel_name": "ReHacQ",
+   "status": "pending",
+   "attempts": 0,
+   "added_at": "2026-12-31T18:00:31Z",
+   "last_error": "配信前または配信中のため、終了後に要約します"
   },
   {
    "video_id": "W8eO1y4PkkU",
@@ -40532,18 +40545,6 @@
    "status": "skipped_short",
    "attempts": 0,
    "added_at": "2026-12-10T06:00:43Z"
-  },
-  {
-   "video_id": "xZE9x_H07wI",
-   "title": "【米国株23時間取引】初心者ほどお金を減らす原因になる？",
-   "published": "2026-12-10T00:00:24+00:00",
-   "url": "https://www.youtube.com/shorts/xZE9x_H07wI",
-   "description": "いつも楽待チャンネルをご視聴いただき、ありがとうございます！\n\n楽待では、一緒に働く仲間を募集しています！\n・楽待チャンネルの「映像ディレクター」\nhttps://recruit.rakumachi.co.jp/videocreator/?uiaid=youtube\n\n・楽待チャンネルの「メディア営業」\nhttps://recruit.rakumachi.co.jp/mediasales/?uiaid=youtube\n\n・新卒採用／インターン\nhttps://firstlogic.snar.jp/index.aspx/?uiaid=youtube\n\n・中途採用（営業、マーケティング、エンジニアなど）\nhttps://recruit.rakumachi.co.jp/job_list/?uiaid=youtube\n\n楽待株式会社（証券コード：6037）のIRはこちら\nhttps://rakumachi.co.jp/ir/personal-investors/?uiaid=youtube\n\n▼不動産投資なら、収益物件数NO.1「楽待アプリ」▼\nhttps://www.rakumachi.jp/r/yhttr4ve?uiaid=youtube\n\n▼さらに実践的で役立つ動画を配信中！▼\n「楽待プレミアム」の詳細はこちら\nhttps://www.rakumachi.jp/lp/premium_service?uiaid=youtube\n月額プラン3300円\n年額プラン29800円（一括年払い）\n\n▼楽待チャンネルで広告・PRをお考えの方はこちら▼\nhttps://www.rakumachi.jp/lp/tieup/?uiaid=youtube\n\n【切り抜き・転載禁止】\n楽待チャンネルの動画は、切り抜き・再編集・転載を一切禁止しております。\n\n【楽待】\n公式サイト：https://www.rakumachi.jp/?uiaid=youtube\n\n【公式SNS】\nX（旧Twitter）：https://twitter.com/RakumachiNews\nLINE＠：https://page.line.me/nyb2478b\nTikTok：https://www.tiktok.com/@rakumachi.jp\nFacebook：https://www.facebook.com/rakumachi/\nInstagram：https://www.instagram.com/rakumachi/\n\n【運営】\n楽待株式会社\n公式HP：https://rakumachi.co.jp/?uiaid=youtube\n\n#ナスダッ子 #NVIDIA #楽待 #ジェンスンファン #米国株23時間取引\n#パランティア #アンソロピック #バフェット\n#Shorts\n\n※『収益物件数No.1』：自社調べ（2026年8月）\n\n※本動画は情報提供を目的としたものであり、当社株式を含む特定の銘柄や金融商品の売買を推奨・勧誘するものではありません。また、動画内の予想・意見は将来の結果を保証するものではありません。\n投資に関する最終的なご判断は、ご自身の責任においてお願いいたします。",
-   "channel_key": "rakumachi",
-   "channel_name": "楽待",
-   "status": "skipped_short",
-   "attempts": 0,
-   "added_at": "2026-12-10T01:00:52Z"
   }
  ]
 }
